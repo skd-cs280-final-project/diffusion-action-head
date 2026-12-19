@@ -1120,6 +1120,8 @@ MODEL_DIR=./eval_results/course_inference/resources/models/joint_final \
 
 ## 全量离线命令
 
+9 个 checkpoint 共用完整验证集。先在仓库根目录执行一次 `python scripts/download_validation_images.py`，准备 11 个场景的双视角 PNG。详见[下载与验收说明](../guides/offline_validation_images.md)。
+
 与自己的闭环错开执行，避免同时占同一 GPU。结果为独立离线 JSON，原 token 不运行此入口。
 
 ### joint_init

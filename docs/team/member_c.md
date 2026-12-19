@@ -76,6 +76,8 @@ mkdir -p logs/course_inference/c
 
 ## 离线模型
 
+9 个 checkpoint 共用完整验证集。先在仓库根目录执行一次 `python scripts/download_validation_images.py`，准备 11 个场景的双视角 PNG。详见[下载与验收说明](../guides/offline_validation_images.md)。
+
 | 模型 ID | 原始目录 |
 | --- | --- |
 | joint_init | `checkpoints/joint_lora_stage2_20261103/best` |

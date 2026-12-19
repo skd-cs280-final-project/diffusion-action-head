@@ -13,7 +13,7 @@
 | 其余 22 个检查点 | joint step 2000–23000，每 1000 步一个 | 既定离线评测；只下载自己负责的版本 |
 | 场景资源 | 12 个任务场景、启动脚本和运行依赖 | 三人分别下载自己负责的场景 |
 | `tasks-a/b/c` | 所负责轨迹的 merged_data.json、mark.json、object_description.json | 指令、初始状态、目标、参考轨迹与指标计算 |
-| `offline-annotations` | 原帧级标注 JSON | 离线评测；验证集图片仍需另行准备 |
+| `offline-annotations` | 原帧级标注 JSON | 离线评测；[验证集图片单独下载](offline_validation_images.md) |
 
 权重保持原参数和配置内容，**解压后仍需修正本机模型路径**。`joint_init` 是第 0 步对照，目录名 `best` 不代表联合训练最优模型。所有 27 项登记模型均提供；其中原 AeroVLA 仅参加闭环评测，另 26 项可参加现有离线评测。
 
@@ -57,7 +57,7 @@ B、C 成员分别把 `A` 替换为 `B`、`C`。默认只准备闭环评测所�
 python scripts/download_release_assets.py --member A --scope all --download --extract
 ```
 
-`--scope all` **不包含验证集图像**；运行离线指标前，仍需准备原验证集前视/下视图片，并保持原标注和数据划分不变。仅进行闭环评测则不需要这些图片。
+`--scope all` **不包含验证集图像**；运行离线指标前，按[验证集图像指南](offline_validation_images.md)执行 `python scripts/download_validation_images.py`，保持原标注和数据划分不变。仅进行闭环评测则不需要这些图片。
 
 集中准备全组资源：
 

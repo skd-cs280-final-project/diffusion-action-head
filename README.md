@@ -39,7 +39,7 @@
 
 ## 快速离线评估
 
-准备环境、7B 基座、原 adapter、原帧级标注、验证集前视/下视图像，以及选定的已训练模型。Release 不含验证集图像；闭环测试只需任务元数据。检查 checkpoint 配置中的旧绝对路径：离线 CLI 不提供基座/adapter 路径覆盖，本机已准备仅修正资源路径的副本，详见[资源说明](docs/team/resources.md)。
+准备环境、7B 基座、原 adapter、原帧级标注、验证集前视/下视图像，以及选定的已训练模型。按[离线验证集图像指南](docs/guides/offline_validation_images.md)下载两个视角的 PNG。闭环测试无需下载这些图片。检查 checkpoint 配置中的旧绝对路径：离线 CLI 不提供基座/adapter 路径覆盖，本机已准备仅修正资源路径的副本，详见[资源说明](docs/team/resources.md)。
 
 ```bash
 conda activate aero_vla

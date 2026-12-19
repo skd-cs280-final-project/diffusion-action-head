@@ -1,0 +1,580 @@
+{
+  "source": "https://huggingface.co/datasets/wangxiangyu0814/TravelUAV",
+  "source_revision": "faa8f2514156455ea7423464cc1295e6f92575cb",
+  "split": "data/continuous_split_seed42.json",
+  "trajectories": 761,
+  "frames": 41176,
+  "images": 82352,
+  "packages": [
+    {
+      "name": "Carla_Town01-val-01.zip",
+      "size": 100933382,
+      "images": 1099,
+      "sha256": "ca4bbb985faf412fd3799962adb81042bce9f17e6a2e77e0f2a75e03d1b8e035"
+    },
+    {
+      "name": "Carla_Town01-val-02.zip",
+      "size": 100948058,
+      "images": 1144,
+      "sha256": "3c6c9aa51123935a453fc8d546cf0ab87127e737e982ad097fb5a4f56a141a29"
+    },
+    {
+      "name": "Carla_Town01-val-03.zip",
+      "size": 100972682,
+      "images": 1141,
+      "sha256": "81e6cd4f0771f4d502050a554f1ae609c6cac55d713c47a76f6c023b3c5485f2"
+    },
+    {
+      "name": "Carla_Town01-val-04.zip",
+      "size": 100948563,
+      "images": 1141,
+      "sha256": "db6a07c5f4cf9a1258eae89018e5915c3443803f0493652b82de5bd7777e0a6e"
+    },
+    {
+      "name": "Carla_Town01-val-05.zip",
+      "size": 101002773,
+      "images": 1132,
+      "sha256": "d639e4806d8f00cb018019977e353fb6a40ce4b95e8d8977038cc029e08221d9"
+    },
+    {
+      "name": "Carla_Town01-val-06.zip",
+      "size": 100918861,
+      "images": 1118,
+      "sha256": "1be943ccc13420198a0388749323e90523dc0dc83244b75f99db0aa1d8683857"
+    },
+    {
+      "name": "Carla_Town01-val-07.zip",
+      "size": 100987353,
+      "images": 1130,
+      "sha256": "463dcf66f630fbe9fd4b0c742d63606f1e81e017aa9a5f226d66687b27a242e9"
+    },
+    {
+      "name": "Carla_Town01-val-08.zip",
+      "size": 100969303,
+      "images": 1124,
+      "sha256": "536f19959e240ae6b36d12384e66cf6b1d345fd13657876244e948e0cc421810"
+    },
+    {
+      "name": "Carla_Town01-val-09.zip",
+      "size": 17296672,
+      "images": 205,
+      "sha256": "6c0bf5789f60184dc66fa0ae9dfafe0e21978be3997cccc4da7de605cf521243"
+    },
+    {
+      "name": "Carla_Town04-val-01.zip",
+      "size": 101012422,
+      "images": 1040,
+      "sha256": "cf9e9a8c2399bbdf94c7af31b3feab469b5edd1ce74d58caa6c60201212bb7b2"
+    },
+    {
+      "name": "Carla_Town04-val-02.zip",
+      "size": 100913439,
+      "images": 1003,
+      "sha256": "848c0c3d62117cc204d66d92691183cbdb461893a0cc3a4962b916539992d149"
+    },
+    {
+      "name": "Carla_Town04-val-03.zip",
+      "size": 100966059,
+      "images": 1048,
+      "sha256": "147200c43b0b05d3a2bfa1ef2a15c27c7a93fe649b3b3eea8e50e13a203488f8"
+    },
+    {
+      "name": "Carla_Town04-val-04.zip",
+      "size": 100939711,
+      "images": 1132,
+      "sha256": "27ddfb0298466e3585a5ae9c9b4c01dd4bdc05014572276bf163f8db825a49c1"
+    },
+    {
+      "name": "Carla_Town04-val-05.zip",
+      "size": 101002136,
+      "images": 1093,
+      "sha256": "1b27a187f72cacabf934f47acfe40901e1f6549cb63259236f47bb9a21653523"
+    },
+    {
+      "name": "Carla_Town04-val-06.zip",
+      "size": 53590303,
+      "images": 538,
+      "sha256": "cfa6233f36d93587917df5d8442ef219e5add7dd7b5c8690b05b1668b946ac97"
+    },
+    {
+      "name": "Carla_Town05-val-01.zip",
+      "size": 100926514,
+      "images": 1048,
+      "sha256": "a4d83115271deec746c0a49033f116cc0ec75ff55e5f0e45f113256e8bd45e73"
+    },
+    {
+      "name": "Carla_Town05-val-02.zip",
+      "size": 100909870,
+      "images": 1029,
+      "sha256": "4d3709d85c11587e36b4f6e2b342efe9c20a75f7c14cd6b81163542e09777e18"
+    },
+    {
+      "name": "Carla_Town05-val-03.zip",
+      "size": 100906432,
+      "images": 1038,
+      "sha256": "52d636ab8846fb7d172f86a4a14fce0cc023b9981a72fc4a26d6f961f3ae91c0"
+    },
+    {
+      "name": "Carla_Town05-val-04.zip",
+      "size": 98602779,
+      "images": 1013,
+      "sha256": "3049cd8ebd810b2e5fb7c2fe2cd28fb3e5f5a94db23bc0d0695cf7d07077a57f"
+    },
+    {
+      "name": "Carla_Town06-val-01.zip",
+      "size": 100971254,
+      "images": 1071,
+      "sha256": "72bfca330997e43663757e65d46c1edd1b1190589febbe3682c830ff788a4bdb"
+    },
+    {
+      "name": "Carla_Town06-val-02.zip",
+      "size": 100968309,
+      "images": 1060,
+      "sha256": "3aa67768ad89c64f66dffc3eb68f77347aa9cad8cd5bd78b37e4411bdaa23054"
+    },
+    {
+      "name": "Carla_Town06-val-03.zip",
+      "size": 100906194,
+      "images": 1072,
+      "sha256": "d525fc7d6b73dd2c11c70b6d9dc312cd965b0090e37c9996345368e62b7aa725"
+    },
+    {
+      "name": "Carla_Town06-val-04.zip",
+      "size": 27599431,
+      "images": 301,
+      "sha256": "8755537e0becb03c4a3494bf17eeb0e11db10531b49e4962003fb7e749a76b01"
+    },
+    {
+      "name": "Carla_Town07-val-01.zip",
+      "size": 100912705,
+      "images": 922,
+      "sha256": "84e022804ad64bec4adf593eee58f7d365b9ddf4ead7a9b3f5cd8e527d808903"
+    },
+    {
+      "name": "Carla_Town07-val-02.zip",
+      "size": 100932558,
+      "images": 905,
+      "sha256": "384b08a6f3ecb79919eeac9c75df53f26fe166e1719412be02ca94c136255f74"
+    },
+    {
+      "name": "Carla_Town07-val-03.zip",
+      "size": 84874706,
+      "images": 819,
+      "sha256": "26832fbc87744a0318a36dcd7004ad97a5744eb6deca91cd72d99fbf6833f6f2"
+    },
+    {
+      "name": "Carla_Town10HD-val-01.zip",
+      "size": 100917434,
+      "images": 847,
+      "sha256": "077d758dd06029572d0e0fe8c95f6826548c4a2730d746e58c2c5f14fcf5bea5"
+    },
+    {
+      "name": "Carla_Town10HD-val-02.zip",
+      "size": 100928004,
+      "images": 922,
+      "sha256": "005e113e901412a0a431a80820f5d23774854de805d71dac6ed3d434f11e41ff"
+    },
+    {
+      "name": "Carla_Town10HD-val-03.zip",
+      "size": 100892576,
+      "images": 850,
+      "sha256": "37c58c1b20b6b3e25f198486ef29d05ed24e74c63ecba8b520baa6b561cf5eed"
+    },
+    {
+      "name": "Carla_Town10HD-val-04.zip",
+      "size": 100955473,
+      "images": 898,
+      "sha256": "7d19febf743cfcf653068d272b58a16736ff17bd08b1a2ebb0416473f9111465"
+    },
+    {
+      "name": "Carla_Town10HD-val-05.zip",
+      "size": 58976901,
+      "images": 521,
+      "sha256": "300d0db5ac36a865752c4874c34115926bc1bfdc7e1be11822e4c7b3f4bd2423"
+    },
+    {
+      "name": "Carla_Town15-val-01.zip",
+      "size": 100978132,
+      "images": 876,
+      "sha256": "8875a33bc73d97aa97150039be3b6d5b5d116e79bef248e07906e2d4b479b55f"
+    },
+    {
+      "name": "Carla_Town15-val-02.zip",
+      "size": 100925248,
+      "images": 857,
+      "sha256": "be66f32108b6b9c60e9bd5ff6fc49db207637466d88ba73d9f58f689e368ceb2"
+    },
+    {
+      "name": "Carla_Town15-val-03.zip",
+      "size": 100929734,
+      "images": 890,
+      "sha256": "5e084f7b8b17878261d7881137326e5cb30ef021e094e16fd3efdc3b3da60eb4"
+    },
+    {
+      "name": "Carla_Town15-val-04.zip",
+      "size": 100966777,
+      "images": 868,
+      "sha256": "40793464b4c6aa029b3f9f7821f4c8fe32178f78171ec27822b2d36ca3562332"
+    },
+    {
+      "name": "Carla_Town15-val-05.zip",
+      "size": 100885558,
+      "images": 872,
+      "sha256": "90fa3fe38980a345fa64a8580ccdbc0bcd3633697a6984b1da14af4ffc9c2a46"
+    },
+    {
+      "name": "Carla_Town15-val-06.zip",
+      "size": 100979227,
+      "images": 839,
+      "sha256": "264d030385bafd09dfeea0db4ee065a527f1ba7fcca8ee11f3074f72f5eeba79"
+    },
+    {
+      "name": "Carla_Town15-val-07.zip",
+      "size": 100967010,
+      "images": 852,
+      "sha256": "b19994b9b6e6c845254dea57bd1bb12bb43022c241b6fda59bdbf732c28a7272"
+    },
+    {
+      "name": "Carla_Town15-val-08.zip",
+      "size": 100948608,
+      "images": 820,
+      "sha256": "eb802278490418a495958fe21fc07bd2c581bdb54680dd605afa3481a9c1490f"
+    },
+    {
+      "name": "Carla_Town15-val-09.zip",
+      "size": 100968438,
+      "images": 886,
+      "sha256": "50f08d8553f828b79121f336a62fcca59a1e8696aa1562d3a6d05729a606945d"
+    },
+    {
+      "name": "Carla_Town15-val-10.zip",
+      "size": 47616651,
+      "images": 384,
+      "sha256": "f57b1b224329cad20112655d73424095c2125f6977f6a9cc4833c92dd6a97bce"
+    },
+    {
+      "name": "ModernCityMap-val-01.zip",
+      "size": 100941674,
+      "images": 941,
+      "sha256": "67078703036d671a635f388a2d9b524dc6a401ab16b846b415b69fcbfc2818cd"
+    },
+    {
+      "name": "ModernCityMap-val-02.zip",
+      "size": 100967023,
+      "images": 932,
+      "sha256": "c2922ed3e5e8854dd753aa426f7422d20f5918c7a689f229706d7cdfda2b1634"
+    },
+    {
+      "name": "ModernCityMap-val-03.zip",
+      "size": 90802350,
+      "images": 845,
+      "sha256": "0b6e32248ec879dadc14606fa96ad87d5461706dd4b65e09f66bd27a98af2245"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-01.zip",
+      "size": 100897610,
+      "images": 879,
+      "sha256": "66e7180b71945f0f8e0aa4624fe68a2f223ccd2b0236a238a50cee76f337f072"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-02.zip",
+      "size": 100970085,
+      "images": 885,
+      "sha256": "4af0e9d4eaa1bc4bc6994dee297f89dbe5a2bfc12201a4525da2fc3cc94761b4"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-03.zip",
+      "size": 100971733,
+      "images": 853,
+      "sha256": "ec66e2033cbbd2b0c21a20f2f1c5cc2f5456d5667d1966c0aff4347b5ab67c2f"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-04.zip",
+      "size": 100941293,
+      "images": 850,
+      "sha256": "d35435cd258f9f403128aacb2caf93535dcd812171179c666efab328390324aa"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-05.zip",
+      "size": 100900160,
+      "images": 887,
+      "sha256": "ced1bbb998893d0f0546ddbaf3139093a5cd0d63e96e853c7beca78940e3cd0a"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-06.zip",
+      "size": 100909923,
+      "images": 887,
+      "sha256": "e5f27124f18aa412d465462e4c77f200493b8cde21788a77e65d10490817fb06"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-07.zip",
+      "size": 100945753,
+      "images": 890,
+      "sha256": "581c3f891ffbefd7b032ce402367fc19e0bf6fd5b0a040688ea5b8f82709fc14"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-08.zip",
+      "size": 100890448,
+      "images": 902,
+      "sha256": "66f9fe99eddcd7c843233b74ac888c7257c31e28fc03b8bb963b42bf04e68fef"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-09.zip",
+      "size": 100909321,
+      "images": 852,
+      "sha256": "c07de437ee586784b44b02e68e22f744539b83088e3a37b6c331a0884539bedd"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-10.zip",
+      "size": 100982052,
+      "images": 877,
+      "sha256": "922e5f3323c758516cd260a6c6310b13ccfe257dbae6e1352f5dc59a31f10f4b"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-11.zip",
+      "size": 100905264,
+      "images": 872,
+      "sha256": "6293f675754dd49d7895d3f03fb024d8438704cbf595dfe881073d369e319212"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-12.zip",
+      "size": 100914070,
+      "images": 897,
+      "sha256": "f9ebecc8fffa59f0cf6c927bc524976ebf0cf37921ea740832101e3305124c5e"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-13.zip",
+      "size": 100947936,
+      "images": 844,
+      "sha256": "4787c854fd95ad77287eb7e910d0483616d9b0a086387e35a863eb4470127fd1"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-14.zip",
+      "size": 100929938,
+      "images": 866,
+      "sha256": "5d695fed1b51452c2b98c7548f20924ab22a44646b2018535831d7155f80bea7"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-15.zip",
+      "size": 100900482,
+      "images": 868,
+      "sha256": "e32602fdcf223d7c5148943c60321170e36985062579016be4dc5f007e3a5a96"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-16.zip",
+      "size": 100964415,
+      "images": 939,
+      "sha256": "7540d0707a866288dc1a136d5aeab8ecbf5c6572a4a3c075fae3e81f55dc67af"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-17.zip",
+      "size": 100871003,
+      "images": 867,
+      "sha256": "2647a7d2c59e9f3acda7c19637642dfd770f831e786a956c16e19de6fabe0892"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-18.zip",
+      "size": 100940964,
+      "images": 867,
+      "sha256": "5cd6db7e329d4384f279bec18fce37ca9a1c943b8a64d09d975e43f31cb6cc7f"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-19.zip",
+      "size": 100896054,
+      "images": 871,
+      "sha256": "88cc875439d34b9f21d82c4a7f5cc2d96035acc02fb528e920f310f6b3436f41"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-20.zip",
+      "size": 100887621,
+      "images": 878,
+      "sha256": "a8239f2433fe4f8c2d542a4992cf0b9eccf8aa2e71fdbb212873dfb474f49535"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-21.zip",
+      "size": 100941073,
+      "images": 876,
+      "sha256": "afa8dc6785396997947f4b2c3b60dcf184b3ccd053ec4af84f7bce949d542cc7"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-22.zip",
+      "size": 100929396,
+      "images": 883,
+      "sha256": "8d9fdb8e7d42bfd3f4778ab58e7234a08210c69ffe08c67531fa61f175075df2"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-23.zip",
+      "size": 100890243,
+      "images": 853,
+      "sha256": "a6ba0fd746de950485fc53b11d8fb29b903ad6a9fbfb4820ced4639732012b6e"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-24.zip",
+      "size": 101019784,
+      "images": 927,
+      "sha256": "0d96151c921ba5ac6946a7ccb2cdcd5bde1d78fd88a02b8c6f10b1d2f921ea78"
+    },
+    {
+      "name": "NYCEnvironmentMegapa-val-25.zip",
+      "size": 13769801,
+      "images": 120,
+      "sha256": "1a016e7e98e2f244ed82e0a04f8e9fbd4da5a34ad9d952ca7d8fde68c9b877cc"
+    },
+    {
+      "name": "NewYorkCity-val-01.zip",
+      "size": 100890814,
+      "images": 878,
+      "sha256": "f56adc7e0079d3eec4984f0defb46eec304d76f5efd012f3e58a6f9b5818d581"
+    },
+    {
+      "name": "NewYorkCity-val-02.zip",
+      "size": 100956223,
+      "images": 896,
+      "sha256": "fec86a5fdb1009c0a6f1ec8985019598d11e2f9d7f8038f2a3e507e4086e8ec5"
+    },
+    {
+      "name": "NewYorkCity-val-03.zip",
+      "size": 100897593,
+      "images": 922,
+      "sha256": "8f4b172866eca4f6a9a4fdce63727f50e911eb023620ae84b4b4837354217c53"
+    },
+    {
+      "name": "NewYorkCity-val-04.zip",
+      "size": 100886744,
+      "images": 890,
+      "sha256": "950e70fd36746c92d2117f98e58703b6b8970090d8b5c6f8bdf9ee426dd69fdd"
+    },
+    {
+      "name": "NewYorkCity-val-05.zip",
+      "size": 100906216,
+      "images": 908,
+      "sha256": "ebbb5d5e650a81f1e185ddf6fac55b0992bb188e07c60778f658771666a1ffd0"
+    },
+    {
+      "name": "NewYorkCity-val-06.zip",
+      "size": 100890054,
+      "images": 904,
+      "sha256": "b61e0a96a477bceb4f57d399a5f44adb5a03474ad5cf665a72c5a3c20fbe9256"
+    },
+    {
+      "name": "NewYorkCity-val-07.zip",
+      "size": 100856986,
+      "images": 880,
+      "sha256": "8f852aa7f9ba90823cff87effa332965a1c9b7b9cecacd78a1a7c6af5c97a21b"
+    },
+    {
+      "name": "NewYorkCity-val-08.zip",
+      "size": 100910097,
+      "images": 937,
+      "sha256": "0c2c50971292277a5f35b139aa2e2ca17267bb03e6b8b6d38f0a5198e38af851"
+    },
+    {
+      "name": "NewYorkCity-val-09.zip",
+      "size": 100890905,
+      "images": 938,
+      "sha256": "fe2331b7f3a723ee56541671ccbdc22f03bb6deec9c89270fa3a3683adac8044"
+    },
+    {
+      "name": "NewYorkCity-val-10.zip",
+      "size": 23668686,
+      "images": 215,
+      "sha256": "dd657c2f58875447aa1ff9a01d22ff3a2720ef1cfe5ce535d23ef7c813bd3450"
+    },
+    {
+      "name": "TropicalIsland-val-01.zip",
+      "size": 100876277,
+      "images": 785,
+      "sha256": "0a872f77ab30ff66938912514cc96bf8093aad0c711c57fc3cb1a029814d7818"
+    },
+    {
+      "name": "TropicalIsland-val-02.zip",
+      "size": 100886900,
+      "images": 812,
+      "sha256": "60493da2909ba46ba8d4925258fa16e4148c4ef69cd4b7d9438e611e8669f849"
+    },
+    {
+      "name": "TropicalIsland-val-03.zip",
+      "size": 100843271,
+      "images": 756,
+      "sha256": "41c72412ad48ab66563af973fe7b9b36eb1bcbd2a33e05de281bdd3198c469bf"
+    },
+    {
+      "name": "TropicalIsland-val-04.zip",
+      "size": 100907839,
+      "images": 787,
+      "sha256": "0a6b8e495d02ba1d0aed6081b2dece00f7bced902bec70ff2523a59949218623"
+    },
+    {
+      "name": "TropicalIsland-val-05.zip",
+      "size": 100999875,
+      "images": 767,
+      "sha256": "8ef14e015be86714eeb47188886debd3baa44c384d4eaba42caade29f22de8e4"
+    },
+    {
+      "name": "TropicalIsland-val-06.zip",
+      "size": 100861077,
+      "images": 781,
+      "sha256": "5de96f38d4fb719733b6d270c2519a73a68d039f0081315529eca73a7acacb27"
+    },
+    {
+      "name": "TropicalIsland-val-07.zip",
+      "size": 100896384,
+      "images": 762,
+      "sha256": "2d021c4b63ad3f6824b570114de7bbb7f66e081fe3a4e66e8860f25711a70a05"
+    },
+    {
+      "name": "TropicalIsland-val-08.zip",
+      "size": 100885208,
+      "images": 799,
+      "sha256": "93dd4c6dbc686e2f0ae5141685978232313044df9e511250072961d4df36fbda"
+    },
+    {
+      "name": "TropicalIsland-val-09.zip",
+      "size": 100916059,
+      "images": 828,
+      "sha256": "99ef064a0ee4fb32a8b4b1cc943c683a9cf8d22377f241196105cc27ce0a83cb"
+    },
+    {
+      "name": "TropicalIsland-val-10.zip",
+      "size": 101006023,
+      "images": 912,
+      "sha256": "bfa9a5d0176475d960e2c4bc41ffe8eb481ed28de4a1fa203449e13fb440da26"
+    },
+    {
+      "name": "TropicalIsland-val-11.zip",
+      "size": 100923437,
+      "images": 872,
+      "sha256": "5d019819cd042a67e7af5d49fd530ab7e9aee5c434da76235e41287f78f8e7a8"
+    },
+    {
+      "name": "TropicalIsland-val-12.zip",
+      "size": 100945773,
+      "images": 811,
+      "sha256": "153285b2f7e5c6867cf93e067e7562bcd8bf1817a95eb300701a979e8d13b38a"
+    },
+    {
+      "name": "TropicalIsland-val-13.zip",
+      "size": 100898773,
+      "images": 830,
+      "sha256": "f48dab52cfb9b24b330bb863b525a7e1fad819ebf22eeabbf30ebe4464ea4c9f"
+    },
+    {
+      "name": "TropicalIsland-val-14.zip",
+      "size": 100888989,
+      "images": 838,
+      "sha256": "9736099960ec60aeb1c2676e71249dde257fef8adf4863eddeb6262827929b21"
+    },
+    {
+      "name": "TropicalIsland-val-15.zip",
+      "size": 100843593,
+      "images": 772,
+      "sha256": "1bc829cd59f0e3d4f2e1f2c16e1eb9f1b14f9df2d0172b1ccdb68db09ff970a7"
+    },
+    {
+      "name": "TropicalIsland-val-16.zip",
+      "size": 53081202,
+      "images": 416,
+      "sha256": "fa651da6470bec5dbb3e257a1527ca0b0bba2b1951a6dcdfeacb6a30d1869761"
+    }
+  ]
+}
