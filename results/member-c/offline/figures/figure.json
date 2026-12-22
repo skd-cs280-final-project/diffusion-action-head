@@ -1,0 +1,42 @@
+{
+  "figure_id": "C-offline-trends",
+  "kind": "individual_offline_validation",
+  "owners": [
+    "C"
+  ],
+  "status": "complete",
+  "source_run_ids": [
+    "C_offline_joint_init_seed42",
+    "C_offline_joint_step_003000_seed42",
+    "C_offline_joint_step_006000_seed42",
+    "C_offline_joint_step_009000_seed42",
+    "C_offline_joint_step_012000_seed42",
+    "C_offline_joint_step_015000_seed42",
+    "C_offline_joint_step_018000_seed42",
+    "C_offline_joint_step_021000_seed42",
+    "C_offline_joint_final_seed42"
+  ],
+  "source_tables": [
+    "offline.csv",
+    "offline.json"
+  ],
+  "sample_counts": {
+    "per_checkpoint": 41176,
+    "continuous_coordinates": 123528,
+    "land_positive": 910,
+    "land_negative": 40266
+  },
+  "selection_rule": "成员 C 的全部 9 个联合检查点，完整 val，按实际训练步数排序。",
+  "units": {
+    "noise_mse": "dimensionless",
+    "normalized_continuous_mse": "dimensionless",
+    "land.f1": "%"
+  },
+  "aggregation_method": "前两项直接取 metrics 原值，第三项取 land.f1 × 100。折线间不插入额外记录。",
+  "exports": [
+    "figures/C-offline-trends.png",
+    "figures/C-offline-trends.svg"
+  ],
+  "caption": "同一联合训练的 9 个检查点各评测 41,176 帧。初始化的两项均方误差最低，6,000 步的 LAND F1 最高。各面板纵轴范围不同。折线连接实际评测点，不表示中间步骤的结果。",
+  "reviewer": null
+}

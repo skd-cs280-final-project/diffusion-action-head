@@ -1,0 +1,4 @@
+run_id,uuid,status,position_m,z_delta_m,angle_deg,speed_m_s,spin_rad_s,collision,flag,detail
+C_preflight_aerovla_original_seen_valset_NewYorkCity,2a070f7b-50d0-490b-a648-633759e51e3b,observed,8.366108179092407,8.366108179092407,0.0,7.640967845916748,0.0,True,True,
+C_preflight_aerovla_original_seen_valset_NewYorkCity,4ff73db6-4e91-422d-bec1-a0aec85928e6,observed,0.0030357202068473548,-0.003005504608154297,8.598035748021676,0.1314079044278088,3.8036686591805755,False,True,
+C_preflight_aerovla_original_seen_valset_NewYorkCity,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,observed,0.003049841256631739,0.0030493736267089844,5.155655837583168,0.1255201404638134,4.2588179178894165,False,True,

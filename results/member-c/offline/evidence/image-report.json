@@ -1,0 +1,25 @@
+{
+  "packages": 95,
+  "pngs": 82352,
+  "shapes": {
+    "((256, 256), 'RGB')": 82352
+  },
+  "cameras": {
+    "downcamera": 41176,
+    "frontcamera": 41176
+  },
+  "scenes": {
+    "Carla_Town01": 9234,
+    "Carla_Town04": 5854,
+    "Carla_Town05": 4128,
+    "Carla_Town06": 3504,
+    "Carla_Town07": 2646,
+    "Carla_Town10HD": 4038,
+    "Carla_Town15": 8144,
+    "ModernCityMap": 2718,
+    "NYCEnvironmentMegapa": 21190,
+    "NewYorkCity": 8368,
+    "TropicalIsland": 12528
+  },
+  "manifest_sha256": "ee4dc60a5d391604ae855326e367c03a096ec2ecf2d34518cf5e966129b6b8c4"
+}

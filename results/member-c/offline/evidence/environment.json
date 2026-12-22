@@ -1,0 +1,22 @@
+{
+  "device": "NVIDIA GeForce RTX 4090",
+  "gpu_source": "hardware.log",
+  "cuda_visible_devices": "0",
+  "package_versions_from_setup": {
+    "accelerate": "0.32.1",
+    "diffusers": "0.30.3",
+    "numpy": "1.26.3",
+    "peft": "0.11.1",
+    "tokenizers": "0.19.1",
+    "torch": "2.1.2",
+    "torchvision": "0.16.2",
+    "transformers": "4.42.4"
+  },
+  "package_source": "setup-aero-PfSIWQFj.log.freeze",
+  "interpreter": "aero_vla/bin/python",
+  "cwd": "P-9901",
+  "launcher": "evidence/run.sh",
+  "OMP_NUM_THREADS": 4,
+  "OPENBLAS_NUM_THREADS": 4,
+  "note": "版本记录来自环境安装快照。九份日志均提示 Transformers 4.42.4 和 tokenizers 0.19.1，前者与模型提示的 4.40.1 有差异。"
+}
