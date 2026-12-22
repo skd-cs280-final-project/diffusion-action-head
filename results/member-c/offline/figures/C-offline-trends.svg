@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<title>成员 C 的 9 个联合训练检查点在完整验证集上的三项离线指标</title>
+<desc>横轴为训练步数。初始化的两项均方误差最低，6000 步的 LAND F1 最高。三幅图采用不同纵轴范围。</desc>
+<rect x="0" y="0" width="1600" height="1120" fill="#ffffff"/>
+<rect x="0" y="0" width="1600" height="9" fill="#116C75"/>
+<text x="65.0" y="60.0" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#116C75">P-9901     /     成员 C     /     离线动作评测</text>
+<text x="1532.0" y="60.0" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="end" fill="#4A6172">完整验证集    ·    761 条轨迹    ·    每个检查点 41,176 帧</text>
+<text x="65.0" y="130.0" font-family="Noto Sans CJK SC, sans-serif" font-size="47" font-weight="700" text-anchor="start" fill="#102F46">初始化时动作误差最低，6,000 步时停止判定的 F1 最高</text>
+<text x="65.0" y="181.0" font-family="Noto Sans CJK SC, sans-serif" font-size="24" font-weight="400" text-anchor="start" fill="#4A6172">同一次联合训练的 9 个检查点，按实际训练步数排列。实心圆标出各指标的最优值。</text>
+<rect x="64" y="221" width="1468" height="2" fill="#DDE7EB"/>
+<rect x="65" y="261" width="6" height="32" fill="#2460AD"/>
+<text x="86.0" y="290.0" font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#102F46">噪声预测 MSE</text>
+<text x="86.0" y="329.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#4A6172">无量纲  ·  越低越好</text>
+<text x="86.0" y="383.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#2460AD">最低值出现在初始化</text>
+<rect x="466" y="415.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="422.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0290</text>
+<rect x="466" y="347.50000000000006" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="354.5" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0310</text>
+<rect x="466" y="280.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="287.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0330</text>
+<polyline points="490.000,406.372 618.683,315.293 747.366,315.324 876.049,316.899 1004.731,332.629 1133.414,343.312 1262.097,356.551 1390.780,363.985 1480.000,364.208" fill="none" stroke="#2460AD" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="490.0" cy="406.3721995945175" r="16" fill="#2460AD" opacity=".13"/>
+<circle cx="490.0" cy="406.3721995945175" r="9" stroke="#2460AD" stroke-width="3" fill="#2460AD"/>
+<rect x="446.0" y="423.3721995945175" width="88" height="22" fill="#FFFFFF"/>
+<text x="490.0" y="440.4" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#2460AD">0.02926</text>
+<circle cx="618.6828422876949" cy="315.2926675561071" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="578.6828422876949" y="279.2926675561071" width="80" height="22" fill="#FFFFFF"/>
+<text x="618.7" y="296.3" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03195</text>
+<circle cx="747.36568457539" cy="315.3236449481664" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="707.36568457539" y="279.3236449481664" width="80" height="22" fill="#FFFFFF"/>
+<text x="747.4" y="296.3" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03195</text>
+<circle cx="876.0485268630849" cy="316.8989424728798" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="836.0485268630849" y="280.8989424728798" width="80" height="22" fill="#FFFFFF"/>
+<text x="876.0" y="297.9" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03191</text>
+<circle cx="1004.73136915078" cy="332.6291550779386" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="964.73136915078" y="296.6291550779386" width="80" height="22" fill="#FFFFFF"/>
+<text x="1004.7" y="313.6" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03144</text>
+<circle cx="1133.414211438475" cy="343.3121506882487" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="1093.414211438475" y="307.3121506882487" width="80" height="22" fill="#FFFFFF"/>
+<text x="1133.4" y="324.3" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03112</text>
+<circle cx="1262.0970537261699" cy="356.5511693903227" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="1222.0970537261699" y="320.5511693903227" width="80" height="22" fill="#FFFFFF"/>
+<text x="1262.1" y="337.6" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03073</text>
+<circle cx="1390.7798960138648" cy="363.98492395560936" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="1350.7798960138648" y="327.98492395560936" width="80" height="22" fill="#FFFFFF"/>
+<text x="1390.8" y="345.0" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03051</text>
+<circle cx="1480.0" cy="364.2083122632802" r="6.4" stroke="#2460AD" stroke-width="3" fill="white"/>
+<rect x="1440.0" y="328.2083122632802" width="80" height="22" fill="#FFFFFF"/>
+<text x="1480.0" y="345.2" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.03050</text>
+<rect x="64" y="463" width="1468" height="2" fill="#DDE7EB"/>
+<rect x="65" y="503" width="6" height="32" fill="#007569"/>
+<text x="86.0" y="532.0" font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#102F46">连续动作 MSE</text>
+<text x="86.0" y="571.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#4A6172">归一化  ·  越低越好</text>
+<text x="86.0" y="625.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#007569">最低值出现在初始化</text>
+<rect x="466" y="657.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="664.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0180</text>
+<rect x="466" y="589.5" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="596.5" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0195</text>
+<rect x="466" y="522.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="529.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">0.0210</text>
+<polyline points="490.000,655.725 618.683,549.027 747.366,562.118 876.049,556.051 1004.731,575.719 1133.414,561.637 1262.097,587.297 1390.780,589.637 1480.000,589.746" fill="none" stroke="#007569" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="490.0" cy="655.7250218844401" r="16" fill="#007569" opacity=".13"/>
+<circle cx="490.0" cy="655.7250218844401" r="9" stroke="#007569" stroke-width="3" fill="#007569"/>
+<rect x="446.0" y="672.7250218844401" width="88" height="22" fill="#FFFFFF"/>
+<text x="490.0" y="689.7" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#007569">0.01803</text>
+<circle cx="618.6828422876949" cy="549.0271172687486" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="578.6828422876949" y="513.0271172687486" width="80" height="22" fill="#FFFFFF"/>
+<text x="618.7" y="530.0" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.02040</text>
+<circle cx="747.36568457539" cy="562.1177168689876" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="707.36568457539" y="526.1177168689876" width="80" height="22" fill="#FFFFFF"/>
+<text x="747.4" y="543.1" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.02011</text>
+<circle cx="876.0485268630849" cy="556.0508694292205" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="836.0485268630849" y="520.0508694292205" width="80" height="22" fill="#FFFFFF"/>
+<text x="876.0" y="537.1" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.02024</text>
+<circle cx="1004.73136915078" cy="575.7185094765176" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="964.73136915078" y="539.7185094765176" width="80" height="22" fill="#FFFFFF"/>
+<text x="1004.7" y="556.7" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.01981</text>
+<circle cx="1133.414211438475" cy="561.6371834070874" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="1093.414211438475" y="525.6371834070874" width="80" height="22" fill="#FFFFFF"/>
+<text x="1133.4" y="542.6" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.02012</text>
+<circle cx="1262.0970537261699" cy="587.2966727887817" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="1222.0970537261699" y="551.2966727887817" width="80" height="22" fill="#FFFFFF"/>
+<text x="1262.1" y="568.3" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.01955</text>
+<circle cx="1390.7798960138648" cy="589.6365497537506" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="1350.7798960138648" y="553.6365497537506" width="80" height="22" fill="#FFFFFF"/>
+<text x="1390.8" y="570.6" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.01950</text>
+<circle cx="1480.0" cy="589.7455240326699" r="6.4" stroke="#007569" stroke-width="3" fill="white"/>
+<rect x="1440.0" y="553.7455240326699" width="80" height="22" fill="#FFFFFF"/>
+<text x="1480.0" y="570.7" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">0.01949</text>
+<rect x="64" y="705" width="1468" height="2" fill="#DDE7EB"/>
+<rect x="65" y="745" width="6" height="32" fill="#A5481F"/>
+<text x="86.0" y="774.0" font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" fill="#102F46">LAND F1</text>
+<text x="86.0" y="813.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#4A6172">百分比  ·  越高越好</text>
+<text x="86.0" y="867.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" text-anchor="start" fill="#A5481F">最高值出现在 6,000 步</text>
+<rect x="466" y="899.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="906.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">91.5%</text>
+<rect x="466" y="831.5" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="838.5" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">92.5%</text>
+<rect x="466" y="764.0" width="1038" height="1.35" fill="#D9E5E9"/>
+<text x="450.0" y="771.0" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#4A6172">93.5%</text>
+<polyline points="490.000,822.460 618.683,882.794 747.366,802.214 876.049,844.481 1004.731,825.250 1133.414,844.481 1262.097,839.755 1390.780,842.125 1480.000,838.587" fill="none" stroke="#A5481F" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="490.0" cy="822.4598214285716" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="450.0" y="786.4598214285716" width="80" height="22" fill="#FFFFFF"/>
+<text x="490.0" y="803.5" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.63</text>
+<circle cx="618.6828422876949" cy="882.7940528634364" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="578.6828422876949" y="899.7940528634364" width="80" height="22" fill="#FFFFFF"/>
+<text x="618.7" y="916.8" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">91.74</text>
+<circle cx="747.36568457539" cy="802.2143866591289" r="16" fill="#A5481F" opacity=".13"/>
+<circle cx="747.36568457539" cy="802.2143866591289" r="9" stroke="#A5481F" stroke-width="3" fill="#A5481F"/>
+<rect x="703.36568457539" y="766.2143866591289" width="88" height="22" fill="#FFFFFF"/>
+<text x="747.4" y="783.2" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#A5481F">92.93</text>
+<circle cx="876.0485268630849" cy="844.4807692307693" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="836.0485268630849" y="808.4807692307693" width="80" height="22" fill="#FFFFFF"/>
+<text x="876.0" y="825.5" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.31</text>
+<circle cx="1004.73136915078" cy="825.2499999999998" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="964.73136915078" y="789.2499999999998" width="80" height="22" fill="#FFFFFF"/>
+<text x="1004.7" y="806.2" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.59</text>
+<circle cx="1133.414211438475" cy="844.4807692307693" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="1093.414211438475" y="808.4807692307693" width="80" height="22" fill="#FFFFFF"/>
+<text x="1133.4" y="825.5" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.31</text>
+<circle cx="1262.0970537261699" cy="839.7551194539255" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="1222.0970537261699" y="803.7551194539255" width="80" height="22" fill="#FFFFFF"/>
+<text x="1262.1" y="820.8" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.38</text>
+<circle cx="1390.7798960138648" cy="842.12464549064" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="1350.7798960138648" y="806.12464549064" width="80" height="22" fill="#FFFFFF"/>
+<text x="1390.8" y="823.1" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.34</text>
+<circle cx="1480.0" cy="838.5871169125987" r="6.4" stroke="#A5481F" stroke-width="3" fill="white"/>
+<rect x="1440.0" y="802.5871169125987" width="80" height="22" fill="#FFFFFF"/>
+<text x="1480.0" y="819.6" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#102F46">92.40</text>
+<text x="490.0" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">0</text>
+<text x="618.7" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">3,000</text>
+<text x="747.4" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">6,000</text>
+<text x="876.0" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">9,000</text>
+<text x="1004.7" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">12,000</text>
+<text x="1133.4" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">15,000</text>
+<text x="1262.1" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">18,000</text>
+<text x="1390.8" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">21,000</text>
+<text x="1480.0" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="600" text-anchor="middle" fill="#102F46">23,080</text>
+<text x="86.0" y="955.0" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#102F46">联合训练步数</text>
+<rect x="64" y="985" width="1468" height="2" fill="#DDE7EB"/>
+<text x="65.0" y="1030.0" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" fill="#4A6172">连续动作包含前向、垂向和偏航。LAND 正例为最后两帧，共 910 帧。离线误差不直接衡量闭环导航成功率。</text>
+<text x="65.0" y="1079.0" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="start" fill="#4A6172">来源    offline.csv     /     9 份原始评测 JSON</text>
+<text x="1533.0" y="1079.0" font-family="Noto Sans CJK SC, sans-serif" font-size="19" font-weight="500" text-anchor="end" fill="#4A6172">DDPM     ·     10 步去噪     ·     seed 42     ·     batch 2</text>
+</svg>

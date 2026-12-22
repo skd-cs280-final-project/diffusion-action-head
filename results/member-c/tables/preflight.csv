@@ -1,0 +1,16 @@
+﻿model,model_id,uuid,native_original_status,position_m,legacy_evidence,separate_diagnostic,formal_inclusion
+M0,aerovla_original,2a070f7b-50d0-490b-a648-633759e51e3b,executed_group_failed,8.366108179092407,logs_and_metrics,checked_only,False
+M0,aerovla_original,4ff73db6-4e91-422d-bec1-a0aec85928e6,executed_group_failed,0.0030357202068473548,logs_and_metrics,checked_only,False
+M0,aerovla_original,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,executed_group_failed,0.003049841256631739,logs_and_metrics,checked_only,False
+M1,diffusion_head_best,2a070f7b-50d0-490b-a648-633759e51e3b,no_verified_record,,logs_and_metrics,checked_only,False
+M1,diffusion_head_best,4ff73db6-4e91-422d-bec1-a0aec85928e6,no_verified_record,,logs_and_metrics,checked_only,False
+M1,diffusion_head_best,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,no_verified_record,,logs_and_metrics,checked_only,False
+M2,joint_init,2a070f7b-50d0-490b-a648-633759e51e3b,no_verified_record,,crash_log_only,checked_only,False
+M2,joint_init,4ff73db6-4e91-422d-bec1-a0aec85928e6,no_verified_record,,crash_log_only,checked_only,False
+M2,joint_init,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,no_verified_record,,crash_log_only,checked_only,False
+M3,joint_step_001000,2a070f7b-50d0-490b-a648-633759e51e3b,no_verified_record,,no_record,checked_only,False
+M3,joint_step_001000,4ff73db6-4e91-422d-bec1-a0aec85928e6,no_verified_record,,no_record,checked_only,False
+M3,joint_step_001000,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,no_verified_record,,no_record,checked_only,False
+M4,joint_final,2a070f7b-50d0-490b-a648-633759e51e3b,no_verified_record,,no_record,checked_only,False
+M4,joint_final,4ff73db6-4e91-422d-bec1-a0aec85928e6,no_verified_record,,no_record,checked_only,False
+M4,joint_final,5b2bc472-65f4-4e2b-a71d-e2bf15a49aac,no_verified_record,,no_record,checked_only,False

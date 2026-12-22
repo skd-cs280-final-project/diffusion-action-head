@@ -1,0 +1,124 @@
+[
+  {
+    "figure_id": "V06_C",
+    "case_id": "C01_success",
+    "owner": "C",
+    "source_run_ids": [
+      "C_formal_aerovla_original_seen_valset_NewYorkCity",
+      "C_formal_diffusion_head_best_seen_valset_NewYorkCity",
+      "C_formal_joint_init_seen_valset_NewYorkCity",
+      "C_formal_joint_step_001000_seen_valset_NewYorkCity",
+      "C_formal_joint_final_seen_valset_NewYorkCity"
+    ],
+    "source_tables": [
+      "coordinates/C01_success.csv",
+      "models.csv"
+    ],
+    "status": "complete",
+    "sample_counts": {
+      "tasks": 1,
+      "models": 5
+    },
+    "selection_rule": "每个划分与场景内，按 UUID 字典序在五模型共同完整的任务中分别取首个 M1 成功和首个 M1 未成功任务。仅 Oracle 属于未成功。选择冻结顺序第一个场景划分作图。",
+    "units": "世界坐标 m，NE 为 m，SPL 为 %",
+    "exports": [
+      "V06_success.png",
+      "V06_success.pdf"
+    ],
+    "aggregation_method": "单条任务",
+    "caption": "NewYorkCity 已见划分，UUID 00d93921-8308-4fd0-bcd6-492217516728。按原始世界坐标绘制等比例 XY 投影。参考终点不能替代真实目标。线段连接记录点，无法还原连续碰撞过程。M0 oracle_，M1 success_，M2 success_，M3 success_，M4 success_。M1、M2、M3、M4 判定成功。M1 的 NE 为 3.74 m，SPL 为 84.20%。 M0 到参考终点的距离较小，但结果仅记为 Oracle。成功判定还依赖模拟器中的目标和停止条件。本例五条轨迹均来自第 1 次尝试，M0 所属包随后发生续跑。五条轨迹均有起点告警。NE 与 SPL 按 P-9901/utils/metric.py 从单条轨迹计算。",
+    "reviewer": null
+  },
+  {
+    "figure_id": "V07_C",
+    "case_id": "C01_success",
+    "owner": "C",
+    "source_run_ids": [
+      "C_formal_aerovla_original_seen_valset_NewYorkCity",
+      "C_formal_diffusion_head_best_seen_valset_NewYorkCity",
+      "C_formal_joint_init_seen_valset_NewYorkCity",
+      "C_formal_joint_step_001000_seen_valset_NewYorkCity",
+      "C_formal_joint_final_seen_valset_NewYorkCity"
+    ],
+    "source_tables": [
+      "coordinates/C01_success.csv",
+      "models.csv",
+      "keyframes.csv"
+    ],
+    "status": "complete",
+    "sample_counts": {
+      "tasks": 1,
+      "models": 5
+    },
+    "selection_rule": "每个划分与场景内，按 UUID 字典序在五模型共同完整的任务中分别取首个 M1 成功和首个 M1 未成功任务。仅 Oracle 属于未成功。选择冻结顺序第一个场景划分作图。",
+    "units": "每模型独立记录帧号",
+    "exports": [
+      "V07_success.png",
+      "V07_success.pdf"
+    ],
+    "aggregation_method": "单条任务",
+    "caption": "NewYorkCity 已见划分，UUID 00d93921-8308-4fd0-bcd6-492217516728。各模型独立选帧，组内左前视、右下视。按原始帧号标记，模型间无时间同步。M0 oracle_，M1 success_，M2 success_，M3 success_，M4 success_。M1、M2、M3、M4 判定成功。M1 的 NE 为 3.74 m，SPL 为 84.20%。 M0 到参考终点的距离较小，但结果仅记为 Oracle。成功判定还依赖模拟器中的目标和停止条件。本例五条轨迹均来自第 1 次尝试，M0 所属包随后发生续跑。五条轨迹均有起点告警。NE 与 SPL 按 P-9901/utils/metric.py 从单条轨迹计算。",
+    "reviewer": null
+  },
+  {
+    "figure_id": "V06_C",
+    "case_id": "C01_failure",
+    "owner": "C",
+    "source_run_ids": [
+      "C_formal_aerovla_original_seen_valset_NewYorkCity",
+      "C_formal_diffusion_head_best_seen_valset_NewYorkCity",
+      "C_formal_joint_init_seen_valset_NewYorkCity",
+      "C_formal_joint_step_001000_seen_valset_NewYorkCity",
+      "C_formal_joint_final_seen_valset_NewYorkCity"
+    ],
+    "source_tables": [
+      "coordinates/C01_failure.csv",
+      "models.csv"
+    ],
+    "status": "complete",
+    "sample_counts": {
+      "tasks": 1,
+      "models": 5
+    },
+    "selection_rule": "每个划分与场景内，按 UUID 字典序在五模型共同完整的任务中分别取首个 M1 成功和首个 M1 未成功任务。仅 Oracle 属于未成功。选择冻结顺序第一个场景划分作图。",
+    "units": "世界坐标 m，NE 为 m，SPL 为 %",
+    "exports": [
+      "V06_failure.png",
+      "V06_failure.pdf"
+    ],
+    "aggregation_method": "单条任务",
+    "caption": "NewYorkCity 已见划分，UUID 03e1cab3-9400-44a6-8d72-8e708064cc05。按原始世界坐标绘制等比例 XY 投影。参考终点不能替代真实目标。线段连接记录点，无法还原连续碰撞过程。M0 无前缀，M1 无前缀，M2 无前缀，M3 success_，M4 无前缀。M3 判定成功。M1 的 NE 为 183.03 m，SPL 为 0.00%。 M3 经过参考路径转弯附近后向 X 增大的方向飞行。其余模型结束时的 X 坐标均小于 −100 m，无法仅凭轨迹断定失败原因。本例 M0 来自续跑的第 2 次尝试，未恢复 RNG。五条轨迹均有起点告警。NE 与 SPL 按 P-9901/utils/metric.py 从单条轨迹计算。",
+    "reviewer": null
+  },
+  {
+    "figure_id": "V07_C",
+    "case_id": "C01_failure",
+    "owner": "C",
+    "source_run_ids": [
+      "C_formal_aerovla_original_seen_valset_NewYorkCity",
+      "C_formal_diffusion_head_best_seen_valset_NewYorkCity",
+      "C_formal_joint_init_seen_valset_NewYorkCity",
+      "C_formal_joint_step_001000_seen_valset_NewYorkCity",
+      "C_formal_joint_final_seen_valset_NewYorkCity"
+    ],
+    "source_tables": [
+      "coordinates/C01_failure.csv",
+      "models.csv",
+      "keyframes.csv"
+    ],
+    "status": "complete",
+    "sample_counts": {
+      "tasks": 1,
+      "models": 5
+    },
+    "selection_rule": "每个划分与场景内，按 UUID 字典序在五模型共同完整的任务中分别取首个 M1 成功和首个 M1 未成功任务。仅 Oracle 属于未成功。选择冻结顺序第一个场景划分作图。",
+    "units": "每模型独立记录帧号",
+    "exports": [
+      "V07_failure.png",
+      "V07_failure.pdf"
+    ],
+    "aggregation_method": "单条任务",
+    "caption": "NewYorkCity 已见划分，UUID 03e1cab3-9400-44a6-8d72-8e708064cc05。各模型独立选帧，组内左前视、右下视。按原始帧号标记，模型间无时间同步。M0 无前缀，M1 无前缀，M2 无前缀，M3 success_，M4 无前缀。M3 判定成功。M1 的 NE 为 183.03 m，SPL 为 0.00%。 M3 经过参考路径转弯附近后向 X 增大的方向飞行。其余模型结束时的 X 坐标均小于 −100 m，无法仅凭轨迹断定失败原因。本例 M0 来自续跑的第 2 次尝试，未恢复 RNG。五条轨迹均有起点告警。NE 与 SPL 按 P-9901/utils/metric.py 从单条轨迹计算。",
+    "reviewer": null
+  }
+]
