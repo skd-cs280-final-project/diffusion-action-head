@@ -1,0 +1,12 @@
+{
+  "phase": "formal",
+  "checked_at": "2026-12-25T12:51:14+08:00",
+  "planned_packages": 25,
+  "complete_packages": 25,
+  "requested": 3325,
+  "accepted": 3325,
+  "missing_in_attempted_packages": 0,
+  "not_started_or_unscored": 0,
+  "fully_scored": true,
+  "partial_runs": []
+}

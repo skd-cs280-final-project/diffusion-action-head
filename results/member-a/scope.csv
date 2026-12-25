@@ -1,0 +1,7 @@
+﻿task_id,status,packages,per_model,easy,hard,model_episodes
+seen_valset/NYCEnvironmentMegapa,included,21-25,281,81,200,1405
+unseen_object_valset/NYCEnvironmentMegapa,included,16-20,189,38,151,945
+seen_valset/Carla_Town07,included,06-10,60,50,10,300
+unseen_object_valset/Carla_Town07,included,01-05,11,7,4,55
+seen_valset/ModernCityMap,included,11-15,124,124,0,620
+unseen_map_valset/ModularPark,outside_plan,,337,220,117,1685

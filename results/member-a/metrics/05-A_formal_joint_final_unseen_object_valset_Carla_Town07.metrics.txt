@@ -1,0 +1,23 @@
+2026-12-22 21:30:56,920 [INFO] -
+Starting analysis for type: unseen_object_valset/Carla_Town07 (Map: Carla_Town07)
+2026-12-22 21:30:56,920 [INFO] -
+Analyzing for path type: full
+2026-12-22 21:30:56,920 [INFO] - Total Count: 11
+2026-12-22 21:30:56,920 [INFO] - Success Rate (SR): 63.64%
+2026-12-22 21:30:56,920 [INFO] - Oracle Success Rate (OSR): 81.82%
+2026-12-22 21:30:56,933 [INFO] - Average Normalized Error (NE): 22.99
+2026-12-22 21:30:56,966 [INFO] - Average Success Path Length (SPL): 49.67%
+2026-12-22 21:30:56,966 [INFO] -
+Analyzing for path type: easy
+2026-12-22 21:30:56,973 [INFO] - Total Count: 7
+2026-12-22 21:30:56,973 [INFO] - Success Rate (SR): 57.14%
+2026-12-22 21:30:56,973 [INFO] - Oracle Success Rate (OSR): 85.71%
+2026-12-22 21:30:56,976 [INFO] - Average Normalized Error (NE): 20.71
+2026-12-22 21:30:56,986 [INFO] - Average Success Path Length (SPL): 37.25%
+2026-12-22 21:30:56,986 [INFO] -
+Analyzing for path type: hard
+2026-12-22 21:30:56,994 [INFO] - Total Count: 4
+2026-12-22 21:30:56,994 [INFO] - Success Rate (SR): 75.00%
+2026-12-22 21:30:56,994 [INFO] - Oracle Success Rate (OSR): 75.00%
+2026-12-22 21:30:56,998 [INFO] - Average Normalized Error (NE): 26.99
+2026-12-22 21:30:57,020 [INFO] - Average Success Path Length (SPL): 71.40%
