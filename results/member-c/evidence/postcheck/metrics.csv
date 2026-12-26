@@ -1,0 +1,16 @@
+﻿model,model_id,period,formal_inclusion,subset,n,SR_pct,OSR_pct,SPL_pct,NE_m
+M0,aerovla_original,before_formal,False,full,3,0.0,0.0,0.0,175.93
+M0,aerovla_original,before_formal,False,easy,2,0.0,0.0,0.0,124.34
+M0,aerovla_original,before_formal,False,hard,1,0.0,0.0,0.0,279.12
+M1,diffusion_head_best,after_formal,False,full,3,33.33,33.33,29.87,115.16
+M1,diffusion_head_best,after_formal,False,easy,2,50.0,50.0,44.81,50.62
+M1,diffusion_head_best,after_formal,False,hard,1,0.0,0.0,0.0,244.24
+M2,joint_init,after_formal,False,full,3,33.33,33.33,25.57,142.24
+M2,joint_init,after_formal,False,easy,2,50.0,50.0,38.35,78.71
+M2,joint_init,after_formal,False,hard,1,0.0,0.0,0.0,269.3
+M3,joint_step_001000,after_formal,False,full,3,66.67,66.67,53.06,93.52
+M3,joint_step_001000,after_formal,False,easy,2,100.0,100.0,79.59,3.14
+M3,joint_step_001000,after_formal,False,hard,1,0.0,0.0,0.0,274.28
+M4,joint_final,after_formal,False,full,3,66.67,66.67,59.49,54.34
+M4,joint_final,after_formal,False,easy,2,50.0,50.0,39.24,79.17
+M4,joint_final,after_formal,False,hard,1,100.0,100.0,100.0,4.69

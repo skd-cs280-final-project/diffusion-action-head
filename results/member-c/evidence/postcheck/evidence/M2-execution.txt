@@ -1,0 +1,20 @@
+[2026.12.26-18.13.38:522][  0]LogVulkanRHI: Display: Device 0: NVIDIA GeForce RTX 4090
+[2026.12.26-18.13.38:523][  0]LogVulkanRHI: Display: Using Device 0: Geometry 1 Tessellation 1 BufferAtomic64 1
+
+Category: seen_valset
+Map Name: NewYorkCity
+Model GPU: 0
+Simulator GPU: 0
+Simulator Port: 40000
+DDP Master Port: 20003
+Config File: work/c-complete/preflight/repo/configs/course/manifests/c/preflight/NewYorkCity.json
+Save Dir: work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity
+2026-12-27 02:13:11,349 - INFO - __init__:98 - Loaded dataset 3.
+Expected `transformers==4.40.1` and `tokenizers==0.19.1` but got `transformers==4.42.4` and `tokenizers==0.19.1`; there might be inference-time regressions due to dependency changes. If in doubt, pleaseuse the above versions.
+[AerialVLA] Loaded diffusion action head from: work/c-complete/preflight/repo/eval_results/course_inference/resources/models/joint_init
+✅ Success!
+work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity/success_2a070f7b-50d0-490b-a648-633759e51e3b
+💥 Collision (Crashed)
+work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity/5b2bc472-65f4-4e2b-a71d-e2bf15a49aac
+💥 Collision (Crashed)
+work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity/4ff73db6-4e91-422d-bec1-a0aec85928e6

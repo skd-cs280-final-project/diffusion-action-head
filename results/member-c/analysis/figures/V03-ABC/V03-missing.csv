@@ -1,0 +1,3 @@
+﻿owner,model,model_id,split,scene,trajectory_uuid,difficulty,expected,n,missing,status
+B,M2,joint_init,seen_valset,TropicalIsland,73c5a5b5-8fe3-4acd-84ad-d899745b455d,hard,105,104,1,incomplete_excluded_from_metrics
+B,M4,joint_final,unseen_map_valset,ModularPark,2701af05-88b3-4fba-9886-a8787ca91c69,easy,189,188,1,incomplete_excluded_from_metrics
