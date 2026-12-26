@@ -24,3 +24,8 @@ diffusion_head_best,seen_valset,NYCEnvironmentMegapa,complete,281,281,0,281,53.7
 joint_init,seen_valset,NYCEnvironmentMegapa,complete,281,281,0,281,57.3,60.5,50.69,71.66,81,67.9,71.6,56.2,34.73,200,53.0,56.0,48.46,86.61
 joint_step_001000,seen_valset,NYCEnvironmentMegapa,complete,281,281,0,281,57.65,59.79,50.69,76.46,81,66.67,67.9,53.46,39.43,200,54.0,56.5,49.57,91.45
 joint_final,seen_valset,NYCEnvironmentMegapa,complete,281,281,0,281,58.01,60.14,51.76,82.34,81,64.2,66.67,52.28,43.33,200,55.5,57.5,51.55,98.14
+aerovla_original,unseen_map_valset,ModularPark,complete,337,337,0,337,41.84,57.27,30.74,58.79,220,42.73,59.55,29.54,46.8,117,40.17,52.99,33.01,81.33
+diffusion_head_best,unseen_map_valset,ModularPark,complete,337,337,0,337,33.53,54.01,23.15,59.85,220,37.27,56.36,24.37,46.59,117,26.5,49.57,20.87,84.77
+joint_init,unseen_map_valset,ModularPark,complete,337,337,0,337,34.72,51.93,24.87,64.56,220,35.45,53.18,23.2,52.34,117,33.33,49.57,28.02,87.55
+joint_step_001000,unseen_map_valset,ModularPark,complete,337,337,0,337,34.12,51.93,24.43,59.34,220,34.09,51.36,22.29,51.34,117,34.19,52.99,28.45,74.39
+joint_final,unseen_map_valset,ModularPark,complete,337,337,0,337,36.8,53.71,26.72,60.14,220,40.0,57.27,27.31,46.01,117,30.77,47.01,25.61,86.71

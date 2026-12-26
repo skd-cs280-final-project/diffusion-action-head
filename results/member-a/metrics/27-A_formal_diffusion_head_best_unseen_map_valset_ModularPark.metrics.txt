@@ -1,0 +1,23 @@
+2026-12-26 06:58:14,992 [INFO] -
+Starting analysis for type: unseen_map_valset/ModularPark (Map: ModularPark)
+2026-12-26 06:58:14,993 [INFO] -
+Analyzing for path type: full
+2026-12-26 06:58:14,997 [INFO] - Total Count: 337
+2026-12-26 06:58:14,997 [INFO] - Success Rate (SR): 33.53%
+2026-12-26 06:58:14,997 [INFO] - Oracle Success Rate (OSR): 54.01%
+2026-12-26 06:58:15,268 [INFO] - Average Normalized Error (NE): 59.85
+2026-12-26 06:58:16,023 [INFO] - Average Success Path Length (SPL): 23.15%
+2026-12-26 06:58:16,024 [INFO] -
+Analyzing for path type: easy
+2026-12-26 06:58:16,265 [INFO] - Total Count: 220
+2026-12-26 06:58:16,265 [INFO] - Success Rate (SR): 37.27%
+2026-12-26 06:58:16,265 [INFO] - Oracle Success Rate (OSR): 56.36%
+2026-12-26 06:58:16,414 [INFO] - Average Normalized Error (NE): 46.59
+2026-12-26 06:58:16,875 [INFO] - Average Success Path Length (SPL): 24.37%
+2026-12-26 06:58:16,875 [INFO] -
+Analyzing for path type: hard
+2026-12-26 06:58:17,115 [INFO] - Total Count: 117
+2026-12-26 06:58:17,115 [INFO] - Success Rate (SR): 26.50%
+2026-12-26 06:58:17,115 [INFO] - Oracle Success Rate (OSR): 49.57%
+2026-12-26 06:58:17,228 [INFO] - Average Normalized Error (NE): 84.77
+2026-12-26 06:58:17,492 [INFO] - Average Success Path Length (SPL): 20.87%
