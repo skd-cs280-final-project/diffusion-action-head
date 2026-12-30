@@ -1,0 +1,173 @@
+{
+  "as_of": "2026-12-27",
+  "repository": "skd-cs280-final-project/diffusion-action-head",
+  "inputs": [
+    {
+      "commit": "b41d4af81900819412efe64fcb4d6c96bbf9869f",
+      "file": "results/member-a/episodes.csv",
+      "sha256": "f4e148c35f960f351496882d5884661f139956f0e46d57ce732849bdb0121671"
+    },
+    {
+      "commit": "b41d4af81900819412efe64fcb4d6c96bbf9869f",
+      "file": "results/member-a/closed-loop-results.csv",
+      "sha256": "9501e4160be0c91b9b3235768cfbe4e0b6b263a613116654375cc6294a64334a"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "results/member-c/tables/episodes.csv",
+      "sha256": "da0c2114cc3df1bad21b7d739fe24fde52514a93ecfb80a2f83fa68d6a6f6195"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "results/member-c/closed-loop-results.csv",
+      "sha256": "dabb8bcaab7cf2f42dc060973c94a7cf2446a6f93bfd8ad3297940b8ec189037"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "results/member-b/closed-loop-results.csv",
+      "sha256": "91ebb0f137ffa6547dde077472aa472b21e787a14bf810b14e2402db292d7ee5"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "results/member-b/B-crosscheck-Carla_Town04.zip",
+      "sha256": "be66d32d50c3b21395771564943b21f8b8401e73810c98f05e254a61db2110dd"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/assignments/a.json",
+      "sha256": "1453082a34fa33e307f790ed2316dc06c23cdc2ec0dfa5fde4463e7bd85175e5"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/NYCEnvironmentMegapa.json",
+      "sha256": "1151901ea89fb3a1cb2d041171b0b9631314156a856920346dc38ed37a9c1905"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/NYCEnvironmentMegapa.json",
+      "sha256": "a3dc6fcc95c3396d89a510a1db985df710102e30e860f4f4796df799d02a8a0e"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town07.json",
+      "sha256": "7036b34bbf9266d4979595c6183399b2c00bcb558e744f2b7af8285c43b6266b"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/Carla_Town07.json",
+      "sha256": "699435c562afe52f0664420dbfa17d9026395913f6536f9d0ddac74b4f19f0ed"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/ModernCityMap.json",
+      "sha256": "1bfdb76e2374c9e748996cdb57320b9233b9ca457f4a809f543456e6cf8df6cf"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/manifests/a/unseen_map_valset/ModularPark.json",
+      "sha256": "a7760fa8c4075037574e2e737f8e3bdbf64826ee01377a87fd104dfb993729e2"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/assignments/b.json",
+      "sha256": "a29691217a88431d64e083758171729d933d86786a83396608c2a6946efe841a"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/TropicalIsland.json",
+      "sha256": "599c3c0283c8744bbb990c44c2fd019faeb490783b1cad10dc8a7fc6f4be2c56"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/TropicalIsland.json",
+      "sha256": "84c1f6704b812a9f5927f8b2b1065148e6b973bd447c0fd8933c0d67ca3b0170"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town04.json",
+      "sha256": "2e03469b1494cdcdd5083008878d09acadb622725abb741fafdac456df8b6a53"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/Carla_Town04.json",
+      "sha256": "bcb81fe01a7f75e35d6d1689357ca1f6cbc6d5b6167a3bbb7a8fec7d15db34dc"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town10HD.json",
+      "sha256": "60e1bcba69e553116257b7a976e2c143a084f1b338cce5f410be62c5260980a8"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/manifests/b/unseen_map_valset/ModularPark.json",
+      "sha256": "ab25a5c787103afec366813dfd86f4a0df53882d26382d1d5380cd0fc9bbd36c"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/assignments/c.json",
+      "sha256": "5ffe1b7f3db3fedb68b7eca0d8cbaf76a09150a073f0ecbc5658e206ef3bd889"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/NewYorkCity.json",
+      "sha256": "7c3c058ed6a0fc0d985b8b9dcd2c326252c447707974c4ff8cfe403b036c565d"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/NewYorkCity.json",
+      "sha256": "a90ff76db9eca17d651160a25a0277ad639964df66046dfed3c75384eb68b919"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town01.json",
+      "sha256": "ac49cee5b4f0ac46f44b3257e9eeeb3f308ae98956d979955b63a68dd2862347"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town05.json",
+      "sha256": "da82d94e59fc3cde50c911827992d840bee8007c0c1d202ca185d3506c0321dd"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/Carla_Town05.json",
+      "sha256": "dbe5e4313d3536f5620aed482da50388581becced1e2667c7492c560b7a0241e"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town06.json",
+      "sha256": "b637db0d7e37fc2e3cadf4508b480b1da3522a5c7cfe288e8894cebf8fee9390"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/Carla_Town06.json",
+      "sha256": "4eae29e9058659de068af438c0fd0508f6f6fcbc2170475c2fcbe9b5c9328309"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/seen_valset_splits/Carla_Town15.json",
+      "sha256": "471a0b256abb37a203b1465eda4d9d964166a3387fb224d0eee947a8f6c63fd6"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "data/uav_dataset/unseen_object_valset_splits/Carla_Town15.json",
+      "sha256": "6a38fb3ed3c2a82516bc78bbf4741751e8aeccbd5cd97accfea3c461733ec08a"
+    },
+    {
+      "commit": "1baaaa55127588ce873a7fd9aac18208a3021654",
+      "file": "configs/course/manifests/c/unseen_map_valset/ModularPark.json",
+      "sha256": "480d08507de6cf866ebbb0f426cf26def37be69f57cd5efac47420a12f80e578"
+    }
+  ],
+  "mirrors_verified_bytewise": [
+    "A-30.zip / episodes.csv and closed-loop-results.csv",
+    "delivery-C / tables/episodes.csv and tables/closed-loop-results.csv"
+  ],
+  "counts": {
+    "A": 5010,
+    "B": 5008,
+    "C": 5005,
+    "planned": 15025,
+    "completed": 15023
+  },
+  "notes": "Evaluation output only. B run IDs are from the course assignment. B missing records are matched by model, split, scene, UUID and group counts."
+}

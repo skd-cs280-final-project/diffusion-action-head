@@ -1,0 +1,9 @@
+Category: seen_valset
+Map Name: NewYorkCity
+Model GPU: 0
+Simulator GPU: 0
+Simulator Port: 40000
+DDP Master Port: 20003
+Config File: work/c-complete/preflight/repo/configs/course/manifests/c/preflight/NewYorkCity.json
+Save Dir: work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity
+Command: env CUDA_VISIBLE_DEVICES=0 aero_vla/bin/python -u work/c-complete/preflight/repo/src/vlnce_src/eval_aerovla.py --project_prefix work/c-complete/preflight/repo --run_type eval --name AerialVLA_Eval --gpu_id 0 --simulator_tool_port 40000 --DDP_MASTER_PORT 20003 --batchSize 1 --maxWaypoints 200 --dataset_path work/c-complete/preflight/repo/dataset_raw --eval_save_path work/c-complete/preflight/preflight/joint_init/seen_valset/NewYorkCity --model_path work/c-complete/preflight/repo/eval_results/course_inference/resources/models/joint_init --eval_json_path work/c-complete/preflight/repo/configs/course/manifests/c/preflight/NewYorkCity.json --map_spawn_area_json_path work/c-complete/preflight/repo/data/meta/map_spawnarea_info.json --object_name_json_path work/c-complete/preflight/repo/data/meta/object_description.json --model_base work/c-complete/preflight/repo/openvla-7b

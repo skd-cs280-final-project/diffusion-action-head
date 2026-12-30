@@ -1,0 +1,23 @@
+2026-12-27 02:21:40,405 [INFO] -
+Starting analysis for type: seen_valset/NewYorkCity (Map: NewYorkCity)
+2026-12-27 02:21:40,405 [INFO] -
+Analyzing for path type: full
+2026-12-27 02:21:40,406 [INFO] - Total Count: 3
+2026-12-27 02:21:40,406 [INFO] - Success Rate (SR): 66.67%
+2026-12-27 02:21:40,406 [INFO] - Oracle Success Rate (OSR): 66.67%
+2026-12-27 02:21:40,410 [INFO] - Average Normalized Error (NE): 54.34
+2026-12-27 02:21:40,423 [INFO] - Average Success Path Length (SPL): 59.49%
+2026-12-27 02:21:40,423 [INFO] -
+Analyzing for path type: easy
+2026-12-27 02:21:40,426 [INFO] - Total Count: 2
+2026-12-27 02:21:40,426 [INFO] - Success Rate (SR): 50.00%
+2026-12-27 02:21:40,426 [INFO] - Oracle Success Rate (OSR): 50.00%
+2026-12-27 02:21:40,427 [INFO] - Average Normalized Error (NE): 79.17
+2026-12-27 02:21:40,429 [INFO] - Average Success Path Length (SPL): 39.24%
+2026-12-27 02:21:40,429 [INFO] -
+Analyzing for path type: hard
+2026-12-27 02:21:40,433 [INFO] - Total Count: 1
+2026-12-27 02:21:40,433 [INFO] - Success Rate (SR): 100.00%
+2026-12-27 02:21:40,433 [INFO] - Oracle Success Rate (OSR): 100.00%
+2026-12-27 02:21:40,435 [INFO] - Average Normalized Error (NE): 4.69
+2026-12-27 02:21:40,443 [INFO] - Average Success Path Length (SPL): 100.00%
