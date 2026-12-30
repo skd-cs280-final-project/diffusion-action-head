@@ -1,0 +1,23 @@
+2026-12-23 13:37:21,510 [INFO] -
+Starting analysis for type: unseen_object_valset/NYCEnvironmentMegapa (Map: NYCEnvironmentMegapa)
+2026-12-23 13:37:21,510 [INFO] -
+Analyzing for path type: full
+2026-12-23 13:37:21,513 [INFO] - Total Count: 189
+2026-12-23 13:37:21,513 [INFO] - Success Rate (SR): 52.38%
+2026-12-23 13:37:21,513 [INFO] - Oracle Success Rate (OSR): 53.44%
+2026-12-23 13:37:21,692 [INFO] - Average Normalized Error (NE): 95.17
+2026-12-23 13:37:22,388 [INFO] - Average Success Path Length (SPL): 46.80%
+2026-12-23 13:37:22,388 [INFO] -
+Analyzing for path type: easy
+2026-12-23 13:37:22,593 [INFO] - Total Count: 38
+2026-12-23 13:37:22,593 [INFO] - Success Rate (SR): 92.11%
+2026-12-23 13:37:22,593 [INFO] - Oracle Success Rate (OSR): 92.11%
+2026-12-23 13:37:22,615 [INFO] - Average Normalized Error (NE): 19.33
+2026-12-23 13:37:22,779 [INFO] - Average Success Path Length (SPL): 75.27%
+2026-12-23 13:37:22,779 [INFO] -
+Analyzing for path type: hard
+2026-12-23 13:37:22,987 [INFO] - Total Count: 151
+2026-12-23 13:37:22,987 [INFO] - Success Rate (SR): 42.38%
+2026-12-23 13:37:22,987 [INFO] - Oracle Success Rate (OSR): 43.71%
+2026-12-23 13:37:23,134 [INFO] - Average Normalized Error (NE): 114.26
+2026-12-23 13:37:23,652 [INFO] - Average Success Path Length (SPL): 39.63%

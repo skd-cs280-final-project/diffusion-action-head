@@ -1,0 +1,27 @@
+2026-12-23 00:55:56,404 [INFO] -
+Starting analysis for type: seen_valset/ModernCityMap (Map: ModernCityMap)
+2026-12-23 00:55:56,404 [INFO] -
+Analyzing for path type: full
+2026-12-23 00:55:56,406 [INFO] - Total Count: 124
+2026-12-23 00:55:56,406 [INFO] - Success Rate (SR): 49.19%
+2026-12-23 00:55:56,406 [INFO] - Oracle Success Rate (OSR): 61.29%
+2026-12-23 00:55:56,457 [INFO] - Average Normalized Error (NE): 27.61
+2026-12-23 00:55:56,633 [INFO] - Average Success Path Length (SPL): 35.16%
+2026-12-23 00:55:56,633 [INFO] -
+Analyzing for path type: easy
+2026-12-23 00:55:56,680 [INFO] - Total Count: 124
+2026-12-23 00:55:56,680 [INFO] - Success Rate (SR): 49.19%
+2026-12-23 00:55:56,680 [INFO] - Oracle Success Rate (OSR): 61.29%
+2026-12-23 00:55:56,723 [INFO] - Average Normalized Error (NE): 27.61
+2026-12-23 00:55:56,898 [INFO] - Average Success Path Length (SPL): 35.16%
+2026-12-23 00:55:56,898 [INFO] -
+Analyzing for path type: hard
+2026-12-23 00:55:56,944 [INFO] - Total Count: 0
+2026-12-23 00:55:56,944 [INFO] - Success Rate (SR): 0.00%
+2026-12-23 00:55:56,944 [INFO] - Oracle Success Rate (OSR): 0.00%
+<workspace>/aero_vla/lib/python3.10/site-packages/numpy/core/fromnumeric.py:3504: RuntimeWarning: Mean of empty slice.
+  return _methods._mean(a, axis=axis, dtype=dtype,
+<workspace>/aero_vla/lib/python3.10/site-packages/numpy/core/_methods.py:129: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+2026-12-23 00:55:56,945 [INFO] - Average Normalized Error (NE): nan
+2026-12-23 00:55:56,945 [INFO] - Average Success Path Length (SPL): nan%
