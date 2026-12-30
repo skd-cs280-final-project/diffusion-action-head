@@ -1,5 +1,7 @@
 # 成员 A 闭环评测
 
+[综合报告与图表](report/README.md) · [V01 全组对比](report/analysis/figures/V01.png) · [纽约案例](report/analysis/figures/V06-details.csv) · [完整下载](https://github.com/skd-cs280-final-project/diffusion-action-head/releases/download/member-a-results-v1/CS280-A-complete-materials.zip)
+
 **30 包、5,010 次正式评测均已核验，缺失 0 次，重复 0 次。** 五个模型各评测相同的 1,002 个任务，其中 easy 520 个、hard 482 个。结果已包含前 25 包和 ModularPark 的 5 包。汇总时只需使用这一版，15 次预检未计入正式成绩。
 
 [30 包成绩表](closed-loop-results.csv) · [V03 分难度统计](V03-A.csv) · [逐任务结果](episodes.csv) · [五模型共同 UUID](common-uuids.csv) · [指标日志索引](metrics-index.csv)
@@ -49,3 +51,7 @@ M2 的 SR 和 SPL 最高，成功数比 M3 多 1 次。M3 的 OSR 最高，NE �
 - [第 20、22 和 27 包的续跑记录](attempts.csv)分别保留 35、4 和 35 条完整结果，随后补齐 154、277 和 302 条。三次仿真中断后均未恢复随机数状态。正常结束的导航失败计入分母。
 - 4,882 次评测触发起点诊断告警，其中 777 次带首帧碰撞标志。位置误差 ≥ 3 厘米、旋转差 ≥ 1°、线速度 ≥ 0.1 米/秒、角速度 ≥ 0.1 弧度/秒或首帧碰撞任一成立即标记。所有完整结果均保留，告警对指标的影响方向尚未测定。
 - [30 份指标文本](metrics/)保留各组的计数、成绩和空组提示，移除了进度条、行尾空白和本机路径前缀。索引的 source_sha256、packaged_sha256 和 published_sha256 分别对应原日志、交付包中的日志副本和本目录的文本。[校验清单](SHA256SUMS)覆盖本目录其他文件。逐任务表中的运行路径指向评测机保留的轨迹和控制台记录。
+
+## 补充材料与统计范围
+
+纽约两条正式任务的五模型轨迹、双视角关键帧以及 15 条独立预检已收录在[综合报告](report/README.md)。预检记录未并入正式成绩。V01 使用全组 15,023 / 15,025 次有效记录。V04 有 17 / 25 个联合检查点符合全量验证口径，B 的 8 个固定 512 帧监控结果单独展示。

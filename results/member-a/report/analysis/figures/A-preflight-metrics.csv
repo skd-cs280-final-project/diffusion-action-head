@@ -1,0 +1,6 @@
+﻿model_id,split,scene,status,requested,completed,missing,full_n,full_SR_pct,full_OSR_pct,full_SPL_pct,full_NE_m,easy_n,easy_SR_pct,easy_OSR_pct,easy_SPL_pct,easy_NE_m,hard_n,hard_SR_pct,hard_OSR_pct,hard_SPL_pct,hard_NE_m
+aerovla_original,seen_valset,NYCEnvironmentMegapa,complete,3,3,0,3,0.0,33.33,0.0,165.6,1,0.0,100.0,0.0,7.22,2,0.0,0.0,0.0,244.78
+diffusion_head_best,seen_valset,NYCEnvironmentMegapa,complete,3,3,0,3,66.67,66.67,31.63,69.93,1,100.0,100.0,0.0,2.9,2,50.0,50.0,47.44,103.44
+joint_init,seen_valset,NYCEnvironmentMegapa,complete,3,3,0,3,33.33,33.33,0.0,155.68,1,100.0,100.0,0.0,2.59,2,0.0,0.0,0.0,232.23
+joint_step_001000,seen_valset,NYCEnvironmentMegapa,complete,3,3,0,3,33.33,33.33,0.0,155.61,1,100.0,100.0,0.0,2.13,2,0.0,0.0,0.0,232.35
+joint_final,seen_valset,NYCEnvironmentMegapa,complete,3,3,0,3,66.67,66.67,32.08,69.76,1,100.0,100.0,0.0,2.18,2,50.0,50.0,48.12,103.55

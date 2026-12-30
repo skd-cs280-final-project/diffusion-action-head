@@ -1,0 +1,465 @@
+{
+  "commit": "84b599378e592bacb7ef8f0fefbef9f89679e4d4",
+  "inputs": {
+    "results/member-a/episodes.csv": "f4e148c35f960f351496882d5884661f139956f0e46d57ce732849bdb0121671",
+    "results/member-c/tables/episodes.csv": "da0c2114cc3df1bad21b7d739fe24fde52514a93ecfb80a2f83fa68d6a6f6195",
+    "results/member-b/closed-loop-results.csv": "91ebb0f137ffa6547dde077472aa472b21e787a14bf810b14e2402db292d7ee5",
+    "results/member-a/closed-loop-results.csv": "9501e4160be0c91b9b3235768cfbe4e0b6b263a613116654375cc6294a64334a",
+    "results/member-c/closed-loop-results.csv": "dabb8bcaab7cf2f42dc060973c94a7cf2446a6f93bfd8ad3297940b8ec189037",
+    "results/member-c/analysis/figures/V03-ABC/V03.csv": "bba6caa7f5646ef76226a9f5a76fb90281001d47848b16c9d38a1b2a672c9814",
+    "results/member-c/offline/offline.csv": "5d0c0a385ab92582d8c5e339bbbbb85b1eb78e9f18a76856d85003740b8679d0",
+    "docs/team/member-a/offline-eight-checkpoints/a-offline-full-metrics.csv": "cb0f55469d49247288d47ea2cb94968a477af903e3f8b0a939d31f745d406c7e"
+  },
+  "figures": [
+    {
+      "figure_id": "V01",
+      "owner": "A",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_aerovla_original_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_aerovla_original_seen_valset_Carla_Town07",
+        "A_formal_diffusion_head_best_seen_valset_Carla_Town07",
+        "A_formal_joint_init_seen_valset_Carla_Town07",
+        "A_formal_joint_step_001000_seen_valset_Carla_Town07",
+        "A_formal_joint_final_seen_valset_Carla_Town07",
+        "A_formal_aerovla_original_unseen_object_valset_Carla_Town07",
+        "A_formal_diffusion_head_best_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_init_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_step_001000_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_final_unseen_object_valset_Carla_Town07",
+        "A_formal_aerovla_original_seen_valset_ModernCityMap",
+        "A_formal_diffusion_head_best_seen_valset_ModernCityMap",
+        "A_formal_joint_init_seen_valset_ModernCityMap",
+        "A_formal_joint_step_001000_seen_valset_ModernCityMap",
+        "A_formal_joint_final_seen_valset_ModernCityMap",
+        "A_formal_aerovla_original_unseen_map_valset_ModularPark",
+        "A_formal_diffusion_head_best_unseen_map_valset_ModularPark",
+        "A_formal_joint_init_unseen_map_valset_ModularPark",
+        "A_formal_joint_step_001000_unseen_map_valset_ModularPark",
+        "A_formal_joint_final_unseen_map_valset_ModularPark",
+        "B_formal_aerovla_original_seen_valset_TropicalIsland",
+        "B_formal_diffusion_head_best_seen_valset_TropicalIsland",
+        "B_formal_joint_init_seen_valset_TropicalIsland",
+        "B_formal_joint_step_001000_seen_valset_TropicalIsland",
+        "B_formal_joint_final_seen_valset_TropicalIsland",
+        "B_formal_aerovla_original_unseen_object_valset_TropicalIsland",
+        "B_formal_diffusion_head_best_unseen_object_valset_TropicalIsland",
+        "B_formal_joint_init_unseen_object_valset_TropicalIsland",
+        "B_formal_joint_step_001000_unseen_object_valset_TropicalIsland",
+        "B_formal_joint_final_unseen_object_valset_TropicalIsland",
+        "B_formal_aerovla_original_seen_valset_Carla_Town04",
+        "B_formal_diffusion_head_best_seen_valset_Carla_Town04",
+        "B_formal_joint_init_seen_valset_Carla_Town04",
+        "B_formal_joint_step_001000_seen_valset_Carla_Town04",
+        "B_formal_joint_final_seen_valset_Carla_Town04",
+        "B_formal_aerovla_original_unseen_object_valset_Carla_Town04",
+        "B_formal_diffusion_head_best_unseen_object_valset_Carla_Town04",
+        "B_formal_joint_init_unseen_object_valset_Carla_Town04",
+        "B_formal_joint_step_001000_unseen_object_valset_Carla_Town04",
+        "B_formal_joint_final_unseen_object_valset_Carla_Town04",
+        "B_formal_aerovla_original_seen_valset_Carla_Town10HD",
+        "B_formal_diffusion_head_best_seen_valset_Carla_Town10HD",
+        "B_formal_joint_init_seen_valset_Carla_Town10HD",
+        "B_formal_joint_step_001000_seen_valset_Carla_Town10HD",
+        "B_formal_joint_final_seen_valset_Carla_Town10HD",
+        "B_formal_aerovla_original_unseen_map_valset_ModularPark",
+        "B_formal_diffusion_head_best_unseen_map_valset_ModularPark",
+        "B_formal_joint_init_unseen_map_valset_ModularPark",
+        "B_formal_joint_step_001000_unseen_map_valset_ModularPark",
+        "B_formal_joint_final_unseen_map_valset_ModularPark",
+        "C_formal_aerovla_original_seen_valset_NewYorkCity",
+        "C_formal_diffusion_head_best_seen_valset_NewYorkCity",
+        "C_formal_joint_init_seen_valset_NewYorkCity",
+        "C_formal_joint_step_001000_seen_valset_NewYorkCity",
+        "C_formal_joint_final_seen_valset_NewYorkCity",
+        "C_formal_aerovla_original_unseen_object_valset_NewYorkCity",
+        "C_formal_diffusion_head_best_unseen_object_valset_NewYorkCity",
+        "C_formal_joint_init_unseen_object_valset_NewYorkCity",
+        "C_formal_joint_step_001000_unseen_object_valset_NewYorkCity",
+        "C_formal_joint_final_unseen_object_valset_NewYorkCity",
+        "C_formal_aerovla_original_seen_valset_Carla_Town01",
+        "C_formal_diffusion_head_best_seen_valset_Carla_Town01",
+        "C_formal_joint_init_seen_valset_Carla_Town01",
+        "C_formal_joint_step_001000_seen_valset_Carla_Town01",
+        "C_formal_joint_final_seen_valset_Carla_Town01",
+        "C_formal_aerovla_original_seen_valset_Carla_Town05",
+        "C_formal_diffusion_head_best_seen_valset_Carla_Town05",
+        "C_formal_joint_init_seen_valset_Carla_Town05",
+        "C_formal_joint_step_001000_seen_valset_Carla_Town05",
+        "C_formal_joint_final_seen_valset_Carla_Town05",
+        "C_formal_aerovla_original_unseen_object_valset_Carla_Town05",
+        "C_formal_diffusion_head_best_unseen_object_valset_Carla_Town05",
+        "C_formal_joint_init_unseen_object_valset_Carla_Town05",
+        "C_formal_joint_step_001000_unseen_object_valset_Carla_Town05",
+        "C_formal_joint_final_unseen_object_valset_Carla_Town05",
+        "C_formal_aerovla_original_seen_valset_Carla_Town06",
+        "C_formal_diffusion_head_best_seen_valset_Carla_Town06",
+        "C_formal_joint_init_seen_valset_Carla_Town06",
+        "C_formal_joint_step_001000_seen_valset_Carla_Town06",
+        "C_formal_joint_final_seen_valset_Carla_Town06",
+        "C_formal_aerovla_original_unseen_object_valset_Carla_Town06",
+        "C_formal_diffusion_head_best_unseen_object_valset_Carla_Town06",
+        "C_formal_joint_init_unseen_object_valset_Carla_Town06",
+        "C_formal_joint_step_001000_unseen_object_valset_Carla_Town06",
+        "C_formal_joint_final_unseen_object_valset_Carla_Town06",
+        "C_formal_aerovla_original_seen_valset_Carla_Town15",
+        "C_formal_diffusion_head_best_seen_valset_Carla_Town15",
+        "C_formal_joint_init_seen_valset_Carla_Town15",
+        "C_formal_joint_step_001000_seen_valset_Carla_Town15",
+        "C_formal_joint_final_seen_valset_Carla_Town15",
+        "C_formal_aerovla_original_unseen_object_valset_Carla_Town15",
+        "C_formal_diffusion_head_best_unseen_object_valset_Carla_Town15",
+        "C_formal_joint_init_unseen_object_valset_Carla_Town15",
+        "C_formal_joint_step_001000_unseen_object_valset_Carla_Town15",
+        "C_formal_joint_final_unseen_object_valset_Carla_Town15",
+        "C_formal_aerovla_original_unseen_map_valset_ModularPark",
+        "C_formal_diffusion_head_best_unseen_map_valset_ModularPark",
+        "C_formal_joint_init_unseen_map_valset_ModularPark",
+        "C_formal_joint_step_001000_unseen_map_valset_ModularPark",
+        "C_formal_joint_final_unseen_map_valset_ModularPark"
+      ],
+      "table": "figures/V01-source-partial.csv",
+      "selection": "全部有效记录，排除 B 两条未完整保存的任务。B 分包均值已舍入。",
+      "denominators": [
+        {
+          "split": "all",
+          "model": "aerovla_original",
+          "n": "3005"
+        },
+        {
+          "split": "all",
+          "model": "diffusion_head_best",
+          "n": "3005"
+        },
+        {
+          "split": "all",
+          "model": "joint_init",
+          "n": "3004"
+        },
+        {
+          "split": "all",
+          "model": "joint_step_001000",
+          "n": "3005"
+        },
+        {
+          "split": "all",
+          "model": "joint_final",
+          "n": "3004"
+        },
+        {
+          "split": "seen_valset",
+          "model": "aerovla_original",
+          "n": "1418"
+        },
+        {
+          "split": "seen_valset",
+          "model": "diffusion_head_best",
+          "n": "1418"
+        },
+        {
+          "split": "seen_valset",
+          "model": "joint_init",
+          "n": "1417"
+        },
+        {
+          "split": "seen_valset",
+          "model": "joint_step_001000",
+          "n": "1418"
+        },
+        {
+          "split": "seen_valset",
+          "model": "joint_final",
+          "n": "1418"
+        },
+        {
+          "split": "unseen_object_valset",
+          "model": "aerovla_original",
+          "n": "629"
+        },
+        {
+          "split": "unseen_object_valset",
+          "model": "diffusion_head_best",
+          "n": "629"
+        },
+        {
+          "split": "unseen_object_valset",
+          "model": "joint_init",
+          "n": "629"
+        },
+        {
+          "split": "unseen_object_valset",
+          "model": "joint_step_001000",
+          "n": "629"
+        },
+        {
+          "split": "unseen_object_valset",
+          "model": "joint_final",
+          "n": "629"
+        },
+        {
+          "split": "unseen_map_valset",
+          "model": "aerovla_original",
+          "n": "958"
+        },
+        {
+          "split": "unseen_map_valset",
+          "model": "diffusion_head_best",
+          "n": "958"
+        },
+        {
+          "split": "unseen_map_valset",
+          "model": "joint_init",
+          "n": "958"
+        },
+        {
+          "split": "unseen_map_valset",
+          "model": "joint_step_001000",
+          "n": "958"
+        },
+        {
+          "split": "unseen_map_valset",
+          "model": "joint_final",
+          "n": "957"
+        }
+      ],
+      "units": "SR, OSR, SPL in %, NE in m",
+      "caption": "五模型总体和三类划分闭环表现（PARTIAL）",
+      "conclusion": "M2 总体成功率最高，M0 未见地图成功率最高。",
+      "files": [
+        "figures/V01.png",
+        "figures/V01.pdf",
+        "figures/V01.svg"
+      ]
+    },
+    {
+      "figure_id": "A-scenes",
+      "owner": "A",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_aerovla_original_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_unseen_object_valset_NYCEnvironmentMegapa",
+        "A_formal_aerovla_original_seen_valset_Carla_Town07",
+        "A_formal_diffusion_head_best_seen_valset_Carla_Town07",
+        "A_formal_joint_init_seen_valset_Carla_Town07",
+        "A_formal_joint_step_001000_seen_valset_Carla_Town07",
+        "A_formal_joint_final_seen_valset_Carla_Town07",
+        "A_formal_aerovla_original_unseen_object_valset_Carla_Town07",
+        "A_formal_diffusion_head_best_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_init_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_step_001000_unseen_object_valset_Carla_Town07",
+        "A_formal_joint_final_unseen_object_valset_Carla_Town07",
+        "A_formal_aerovla_original_seen_valset_ModernCityMap",
+        "A_formal_diffusion_head_best_seen_valset_ModernCityMap",
+        "A_formal_joint_init_seen_valset_ModernCityMap",
+        "A_formal_joint_step_001000_seen_valset_ModernCityMap",
+        "A_formal_joint_final_seen_valset_ModernCityMap",
+        "A_formal_aerovla_original_unseen_map_valset_ModularPark",
+        "A_formal_diffusion_head_best_unseen_map_valset_ModularPark",
+        "A_formal_joint_init_unseen_map_valset_ModularPark",
+        "A_formal_joint_step_001000_unseen_map_valset_ModularPark",
+        "A_formal_joint_final_unseen_map_valset_ModularPark"
+      ],
+      "table": "figures/A-scenes.csv",
+      "selection": "A 的六组划分与五模型，共 30 包",
+      "denominators": "5010/5010",
+      "units": "SR, SPL in %",
+      "caption": "成员 A 分场景成绩",
+      "conclusion": "M0 在 A 的 ModularPark 分片领先。",
+      "files": [
+        "figures/A-scenes.png",
+        "figures/A-scenes.pdf",
+        "figures/A-scenes.svg"
+      ]
+    },
+    {
+      "figure_id": "V04-partial",
+      "owner": "A",
+      "source_run_ids": [
+        "joint_init",
+        "joint_step_001000",
+        "joint_step_003000",
+        "joint_step_004000",
+        "joint_step_006000",
+        "joint_step_007000",
+        "joint_step_009000",
+        "joint_step_010000",
+        "joint_step_012000",
+        "joint_step_013000",
+        "joint_step_015000",
+        "joint_step_016000",
+        "joint_step_018000",
+        "joint_step_019000",
+        "joint_step_021000",
+        "joint_step_022000",
+        "joint_final"
+      ],
+      "table": "figures/V04-partial.csv",
+      "selection": "A、C 的全验证集结果，B 缺失处断线。",
+      "denominators": "17/25, 41176 frames per checkpoint",
+      "units": "MSE, LAND F1 in %",
+      "caption": "联合检查点离线趋势（PARTIAL）",
+      "conclusion": "已取得的检查点中 step 0 动作误差最低。",
+      "files": [
+        "figures/V04-partial.png",
+        "figures/V04-partial.pdf",
+        "figures/V04-partial.svg"
+      ]
+    },
+    {
+      "figure_id": "V04-B-monitor",
+      "owner": "B / A",
+      "source_run_ids": [
+        "diffusion_head_best",
+        "joint_step_002000",
+        "joint_step_005000",
+        "joint_step_008000",
+        "joint_step_011000",
+        "joint_step_014000",
+        "joint_step_017000",
+        "joint_step_020000",
+        "joint_step_023000"
+      ],
+      "table": "figures/B-history.csv",
+      "selection": "training_metadata.last_validation",
+      "denominators": "8 × 512 subset and 1 × 41176 historical reference",
+      "units": "MSE, F1 %",
+      "conclusion": "监控子集的 8 点仅在同一子集内比较。",
+      "files": [
+        "figures/V04-B-monitor.png",
+        "figures/V04-B-monitor.pdf",
+        "figures/V04-B-monitor.svg"
+      ]
+    },
+    {
+      "figure_id": "V06-success",
+      "owner": "A",
+      "uuid": "049d8411-b320-48fd-ba8b-48391985bad2",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa"
+      ],
+      "table": "figures/V06-details.csv",
+      "selection": "首个 M1 success，按 UUID 排序。取首帧、中间最大 XY 偏离帧和末两帧。",
+      "denominators": "1 UUID × 5 models",
+      "units": "world XY in m, NE m, SPL %, original frame ID",
+      "conclusion": "五模型均成功，路径效率存在差异。",
+      "files": [
+        "figures/V06-success.png",
+        "figures/V06-success.pdf"
+      ]
+    },
+    {
+      "figure_id": "V07-success",
+      "owner": "A",
+      "uuid": "049d8411-b320-48fd-ba8b-48391985bad2",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa"
+      ],
+      "table": "figures/V07-frames.csv",
+      "selection": "首个 M1 success，按 UUID 排序。取首帧、中间最大 XY 偏离帧和末两帧。",
+      "denominators": "1 UUID × 5 models",
+      "units": "world XY in m, NE m, SPL %, original frame ID",
+      "conclusion": "五模型均成功，路径效率存在差异。",
+      "files": [
+        "figures/V07-success-preview.png",
+        "https://github.com/skd-cs280-final-project/diffusion-action-head/releases/download/member-a-results-v1/V07-success.png",
+        "https://github.com/skd-cs280-final-project/diffusion-action-head/releases/download/member-a-results-v1/V07-success.pdf"
+      ]
+    },
+    {
+      "figure_id": "V06-failure",
+      "owner": "A",
+      "uuid": "0386165f-ef66-44ba-aeab-8d0d220b5422",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa"
+      ],
+      "table": "figures/V06-details.csv",
+      "selection": "首个 M1 failure，按 UUID 排序。取首帧、中间最大 XY 偏离帧和末两帧。",
+      "denominators": "1 UUID × 5 models",
+      "units": "world XY in m, NE m, SPL %, original frame ID",
+      "conclusion": "M0、M2、M4 成功，M1、M3 未成功。",
+      "files": [
+        "figures/V06-failure.png",
+        "figures/V06-failure.pdf"
+      ]
+    },
+    {
+      "figure_id": "V07-failure",
+      "owner": "A",
+      "uuid": "0386165f-ef66-44ba-aeab-8d0d220b5422",
+      "source_run_ids": [
+        "A_formal_aerovla_original_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_diffusion_head_best_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_init_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_step_001000_seen_valset_NYCEnvironmentMegapa",
+        "A_formal_joint_final_seen_valset_NYCEnvironmentMegapa"
+      ],
+      "table": "figures/V07-frames.csv",
+      "selection": "首个 M1 failure，按 UUID 排序。取首帧、中间最大 XY 偏离帧和末两帧。",
+      "denominators": "1 UUID × 5 models",
+      "units": "world XY in m, NE m, SPL %, original frame ID",
+      "conclusion": "M0、M2、M4 成功，M1、M3 未成功。",
+      "files": [
+        "figures/V07-failure-preview.png",
+        "https://github.com/skd-cs280-final-project/diffusion-action-head/releases/download/member-a-results-v1/V07-failure.png",
+        "https://github.com/skd-cs280-final-project/diffusion-action-head/releases/download/member-a-results-v1/V07-failure.pdf"
+      ]
+    }
+  ],
+  "attachments": {
+    "B": {
+      "source": "training_metadata.last_validation",
+      "sha256": "c73e6bbd172d69e813abaf8ceeb020de39d115a5ee0c05d9855f3b46d141038d",
+      "subset": "b10691015dfd3c418cf99466cd0e5556f85aa16bc3255d85f1aed911c1395787",
+      "rows": 9
+    },
+    "cases": {
+      "input_sha256": "918419d5c50543aadb33dada6a9c762e6379399509ab336ba7fc7f9db7d59eec",
+      "checksums": 5357,
+      "runs": 10,
+      "states": 3805,
+      "rgb_pairs": 769,
+      "warnings": 8,
+      "flags": 3,
+      "max_start_m": 0.1571851866310442,
+      "at_least_one_m": 0
+    },
+    "preflight": {
+      "input_sha256": "474daef09a6d0408fe7456c652ee61182e6fbbeaf3aaf07c895caa5b65e5c484",
+      "checksums": 5425,
+      "runs": 15,
+      "states": 3810,
+      "rgb_pairs": 774,
+      "warnings": 15,
+      "flags": 7,
+      "max_start_m": 10.154133319854736,
+      "at_least_one_m": 6
+    }
+  }
+}

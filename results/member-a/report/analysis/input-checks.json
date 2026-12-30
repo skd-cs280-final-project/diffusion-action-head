@@ -1,0 +1,30 @@
+{
+  "B": {
+    "source": "training_metadata.last_validation",
+    "sha256": "c73e6bbd172d69e813abaf8ceeb020de39d115a5ee0c05d9855f3b46d141038d",
+    "subset": "b10691015dfd3c418cf99466cd0e5556f85aa16bc3255d85f1aed911c1395787",
+    "rows": 9
+  },
+  "cases": {
+    "input_sha256": "918419d5c50543aadb33dada6a9c762e6379399509ab336ba7fc7f9db7d59eec",
+    "checksums": 5357,
+    "runs": 10,
+    "states": 3805,
+    "rgb_pairs": 769,
+    "warnings": 8,
+    "flags": 3,
+    "max_start_m": 0.1571851866310442,
+    "at_least_one_m": 0
+  },
+  "preflight": {
+    "input_sha256": "474daef09a6d0408fe7456c652ee61182e6fbbeaf3aaf07c895caa5b65e5c484",
+    "checksums": 5425,
+    "runs": 15,
+    "states": 3810,
+    "rgb_pairs": 774,
+    "warnings": 15,
+    "flags": 7,
+    "max_start_m": 10.154133319854736,
+    "at_least_one_m": 6
+  }
+}
